@@ -1,0 +1,41 @@
+{
+ "schema": 2,
+ "student": "P76151327",
+ "email": "shawn920430@gmail.com",
+ "head": "ecdc9722d9ecfa3d6ea900ceef78924ba1bb7bfc",
+ "base": "ddd3c480ef7bfac6c2c27e16811d5a9ae24f64bd",
+ "upstream": "cac8a96ce4a35c8754f85b6d3858fe428bfb78c3",
+ "files": [
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/CPU.scala",
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/DataBus.scala",
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/Execute.scala",
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/InstructionDecode.scala",
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/InstructionFetch.scala",
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/MemoryAccess.scala",
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/WriteBack.scala",
+  "software/programs/quiz-arith/routines.S",
+  "software/programs/quiz-enc/routines.S",
+  "software/programs/quiz-nn/routines.S",
+  "software/programs/quiz-sine/routines.S"
+ ],
+ "change_sha256": "1b2d3df5abd4ba5e48d9490c18440b2bb89b469d78930a336dc352200bf271bd",
+ "questions": [
+  {
+   "file": "software/programs/quiz-nn/routines.S",
+   "line": 176,
+   "exercise": null,
+   "quote": "    call    quiz_dfs",
+   "prompt": "What is this instruction for in your routine, and what would one call cost (more or fewer cycles, and why) without it?",
+   "answer": "前一行將 a0 減一，這個 call quiz_dfs 會計算下一層的 dfs(n-1, x)，並把結果放回 a0。返回後，程式從堆疊取回本層保存的 t0，也就是 x xor n，再加到 a0。先前保存的 ra 則用來返回上一層。若刪掉這個 call，n 大於零時就不會繼續遞迴，因此執行的指令與週期會減少，但會漏掉下一層的累加結果，不符合函式規格。"
+  },
+  {
+   "file": "1-single-cycle/src/main/scala/mycpu/singlecycle/DataBus.scala",
+   "line": 46,
+   "exercise": "1.7",
+   "quote": "    io.core.resp.valid := Mux1H(select, io.devices.map(_.resp.valid))",
+   "prompt": "Why is it written this way and not in a similar way (another operator, width, condition or order)? What would go wrong with the other one?",
+   "answer": "這行就是看 select 選到哪個裝置，只有那個裝置真的回應了，io.core.resp.valid 才會變成 true。像 CPU 在等 UART 時，就算其他裝置已經有回應，也不能算這次完成。如果直接把所有裝置的 resp.valid 做 OR，或直接用 req.valid，CPU 就可能還沒等到 UART 回應就繼續執行，造成錯誤。"
+  }
+ ],
+ "answered_at": "2026-12-04T23:06:38+0800"
+}
