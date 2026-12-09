@@ -1,0 +1,9 @@
+Retired instructions: 2063199
+div: 1131
+divu: 48
+rem: 6909
+remu: 48
+Total division instructions: 8136
+Divisions preceded by 34 idle cycles: 8136
+Idle cycles before other instructions: 0
+Trailing idle cycles: 0

@@ -1,0 +1,12 @@
+{
+  "division_index": 10,
+  "operation": "rem",
+  "pc": "8000076c",
+  "dividend": 14,
+  "divisor": 3,
+  "result_hex": "00000002",
+  "idle_cycles": 34,
+  "request_cycle": 142318,
+  "response_cycle": 142352,
+  "trace_start": 142313
+}
