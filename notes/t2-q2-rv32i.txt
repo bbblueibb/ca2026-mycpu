@@ -1,0 +1,25 @@
+make: Entering directory '/home/shawn/ca2026-mycpu/2-rv32im'
+/home/shawn/ca2026-mycpu/build/t2/Vsim +elf=/home/shawn/ca2026-mycpu/build/t2-q2/sw/mycpu/rv32i/dhrystone.elf +max-cycles=500000000 +stamp='id=P76151327 email=shawn920430@gmail.com head=8b2ae44033fc nonce=c8c02f80d9d7' +retire-log=/home/shawn/ca2026-mycpu/build/logs/t2-q2-rv32i-retire.log
+Dhrystone(1.1-mc), 1000 passes
+IntGlob                    5
+BoolGlob                   1
+Char1Glob                  65
+Char2Glob                  66
+Array1Glob[8]              7
+Array2Glob[8][7]           1010
+PtrGlb->Discr              0
+PtrGlb->EnumComp           2
+PtrGlb->IntComp            17
+PtrGlb->StringComp         DHRYSTONE PROGRAM, SOME STRING
+PtrGlbNext->Discr          0
+PtrGlbNext->EnumComp       1
+PtrGlbNext->IntComp        18
+PtrGlbNext->StringComp     DHRYSTONE PROGRAM, SOME STRING
+PtrComp same in both       1
+perf: cycles 489083
+perf: instret 489082
+perf: cycles/loop 489
+perf: DMIPS/MHz*1000 1163
+check: PASS
+cycles=521551 instret=521551
+make: Leaving directory '/home/shawn/ca2026-mycpu/2-rv32im'

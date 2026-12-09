@@ -1,0 +1,16 @@
+Arguments: a0=4, a1=10
+Caller: pc=800012ec inst=78d000ef next=80002278 rd=1 val=800012f0 mem=- csr=- trap=- halt=0 mip=-
+pc=80002278 inst=00058613 next=8000227c rd=12 val=0000000a mem=- csr=- trap=- halt=0 mip=-
+pc=8000227c inst=00050593 next=80002280 rd=11 val=00000004 mem=- csr=- trap=- halt=0 mip=-
+pc=80002280 inst=fff00513 next=80002284 rd=10 val=ffffffff mem=- csr=- trap=- halt=0 mip=-
+pc=80002284 inst=02060c63 next=80002288 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+pc=80002288 inst=00100693 next=8000228c rd=13 val=00000001 mem=- csr=- trap=- halt=0 mip=-
+pc=8000228c inst=00b67a63 next=800022a0 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+pc=800022a0 inst=00000513 next=800022a4 rd=10 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+pc=800022a4 inst=00c5e663 next=800022b0 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+pc=800022b0 inst=0016d693 next=800022b4 rd=13 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+pc=800022b4 inst=00165613 next=800022b8 rd=12 val=00000005 mem=- csr=- trap=- halt=0 mip=-
+pc=800022b8 inst=fe0696e3 next=800022bc rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+pc=800022bc inst=00008067 next=800012f0 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+Function-body instructions: 12
+Returned a0: 0
