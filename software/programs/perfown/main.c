@@ -79,10 +79,10 @@ int main(void)
 
     uint32_t result = work(seed, iterations);
 
-    // Freeze before the extra NOP.
+    // Freeze after the extra NOP.
     __asm__ volatile(ZICSR_ON
-                     "csrw mcountinhibit, %0\n\t"
-                     "nop" ZICSR_OFF
+                     "nop\n\t"
+                     "csrw mcountinhibit, %0" ZICSR_OFF
                      :
                      : "r"(INHIBIT_ALL)
                      : "memory");

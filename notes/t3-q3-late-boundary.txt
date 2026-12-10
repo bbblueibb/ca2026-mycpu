@@ -1,0 +1,9 @@
+80000130:	00050593          	mv	a1,a0
+80000134:	00a12623          	sw	a0,12(sp)
+80000138:	00000013          	nop
+8000013c:	32041073          	csrw	mcountinhibit,s0
+80000140:	b00027f3          	csrr	a5,mcycle
+80000144:	00f12023          	sw	a5,0(sp)
+80000148:	b02027f3          	csrr	a5,minstret
+8000014c:	00f12223          	sw	a5,4(sp)
+80000150:	b0302473          	csrr	s0,mhpmcounter3
