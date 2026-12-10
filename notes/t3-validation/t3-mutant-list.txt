@@ -1,0 +1,7 @@
+sra
+no-sign-fix
+mtip-bit5
+mret-no-mpie
+no-illegal-csr
+csr-always-writes
+mtval-zero

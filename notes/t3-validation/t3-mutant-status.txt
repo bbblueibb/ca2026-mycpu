@@ -1,0 +1,7 @@
+mutant=sra make_exit=2
+mutant=no-sign-fix make_exit=2
+mutant=mtip-bit5 make_exit=2
+mutant=mret-no-mpie make_exit=2
+mutant=no-illegal-csr make_exit=2
+mutant=csr-always-writes make_exit=2
+mutant=mtval-zero make_exit=2
