@@ -1,0 +1,55 @@
+Cycle indices are zero-based.
+
+Source: build/logs/t3-q2-irqtrap-tick1-retire.log
+IRQ 1: cycle=1555, preceding_idle=0
+pc=8000024c inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+IRQ 2: cycle=3094, preceding_idle=0
+pc=80000234 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+IRQ 3: cycle=4633, preceding_idle=0
+pc=80000240 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+IRQ 4: cycle=6172, preceding_idle=0
+pc=8000024c inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+IRQ 5: cycle=7711, preceding_idle=0
+pc=80000234 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+IRQ 6: cycle=9250, preceding_idle=0
+pc=80000240 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+WFI: start=28992, retire=30477, wait=1485
+pc=800002d8 inst=10500073 next=800002dc rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+IRQ 7: cycle=30479, preceding_idle=0
+pc=800002e0 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+WFI: start=30550, retire=32015, wait=1465
+pc=800002d8 inst=10500073 next=800002dc rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+IRQ 8: cycle=32017, preceding_idle=0
+pc=800002e0 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+end cycles=35528 instret=31550 exit=0
+Completed divisions/remainders: 30
+Division waits: 1020; WFI waits: 2950
+Canceled waits: 0; other waits: 0
+Trap cycles: 8; cycles-instret: 3978
+
+Source: build/logs/t3-q2-irqtrap-tick45-retire.log
+IRQ 1: cycle=67545, preceding_idle=0
+pc=80000264 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+IRQ 2: cycle=135045, preceding_idle=0
+pc=80000264 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+IRQ 3: cycle=202545, preceding_idle=0
+pc=80000264 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+IRQ 4: cycle=270045, preceding_idle=0
+pc=80000264 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+IRQ 5: cycle=337545, preceding_idle=0
+pc=80000264 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+IRQ 6: cycle=405045, preceding_idle=0
+pc=80000264 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+WFI: start=405518, retire=472995, wait=67477
+pc=800002d8 inst=10500073 next=800002dc rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+IRQ 7: cycle=472997, preceding_idle=0
+pc=800002e0 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+WFI: start=473068, retire=540495, wait=67427
+pc=800002d8 inst=10500073 next=800002dc rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+IRQ 8: cycle=540497, preceding_idle=0
+pc=800002e0 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+end cycles=544008 instret=408076 exit=0
+Completed divisions/remainders: 30
+Division waits: 1020; WFI waits: 134904
+Canceled waits: 0; other waits: 0
+Trap cycles: 8; cycles-instret: 135932
