@@ -1,0 +1,141 @@
+341-pc=80000114 inst=01170733 next=80000118 rd=14 val=5a1900eb mem=- csr=- trap=- halt=0 mip=-
+342-idle 29
+343:pc=80000118 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+344-pc=80000044 inst=fc010113 next=80000048 rd=2 val=803fffb0 mem=- csr=- trap=- halt=0 mip=00000080
+--
+663-pc=80000114 inst=01170733 next=80000118 rd=14 val=ead1f524 mem=- csr=- trap=- halt=0 mip=-
+664-idle 34
+665:pc=80000118 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+666-pc=80000044 inst=fc010113 next=80000048 rd=2 val=803fffb0 mem=- csr=- trap=- halt=0 mip=00000080
+--
+985-pc=80000114 inst=01170733 next=80000118 rd=14 val=72fd3df9 mem=- csr=- trap=- halt=0 mip=-
+986-idle 34
+987:pc=80000118 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+988-pc=80000044 inst=fc010113 next=80000048 rd=2 val=803fffb0 mem=- csr=- trap=- halt=0 mip=00000080
+--
+1307-pc=80000114 inst=01170733 next=80000118 rd=14 val=596932fa mem=- csr=- trap=- halt=0 mip=-
+1308-idle 34
+1309:pc=80000118 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+1310-pc=80000044 inst=fc010113 next=80000048 rd=2 val=803fffb0 mem=- csr=- trap=- halt=0 mip=00000080
+--
+1629-pc=80000114 inst=01170733 next=80000118 rd=14 val=1beb2577 mem=- csr=- trap=- halt=0 mip=-
+1630-idle 34
+1631:pc=80000118 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+1632-pc=80000044 inst=fc010113 next=80000048 rd=2 val=803fffb0 mem=- csr=- trap=- halt=0 mip=00000080
+--
+1951-pc=80000114 inst=01170733 next=80000118 rd=14 val=b6461980 mem=- csr=- trap=- halt=0 mip=-
+1952-idle 34
+1953:pc=80000118 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+1954-pc=80000044 inst=fc010113 next=80000048 rd=2 val=803fffb0 mem=- csr=- trap=- halt=0 mip=00000080
+--
+37410-pc=800002f0 inst=10500073 next=800002f4 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+37411-pc=800002f4 inst=30062073 next=800002f8 rd=0 val=00000000 mem=- csr=300:00001888 trap=- halt=0 mip=00000080
+37412:pc=800002f8 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+37413-pc=80000044 inst=fc010113 next=80000048 rd=2 val=803fffb0 mem=- csr=- trap=- halt=0 mip=00000080
+--
+37484-pc=800002f0 inst=10500073 next=800002f4 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+37485-pc=800002f4 inst=30062073 next=800002f8 rd=0 val=00000000 mem=- csr=300:00001888 trap=- halt=0 mip=00000080
+37486:pc=800002f8 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+37487-pc=80000044 inst=fc010113 next=80000048 rd=2 val=803fffb0 mem=- csr=- trap=- halt=0 mip=00000080
+411:pc=800000d0 inst=30200073 next=80000118 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+412-idle 34
+413-pc=80000118 inst=02f757b3 next=8000011c rd=15 val=0b43201d mem=- csr=- trap=- halt=0 mip=-
+--
+733:pc=800000d0 inst=30200073 next=80000118 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+734-idle 34
+735-pc=80000118 inst=02f757b3 next=8000011c rd=15 val=2ef6caa0 mem=- csr=- trap=- halt=0 mip=-
+--
+1055:pc=800000d0 inst=30200073 next=80000118 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+1056-idle 34
+1057-pc=80000118 inst=02f757b3 next=8000011c rd=15 val=0b7fb965 mem=- csr=- trap=- halt=0 mip=-
+--
+1377:pc=800000d0 inst=30200073 next=80000118 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+1378-idle 34
+1379-pc=80000118 inst=02f757b3 next=8000011c rd=15 val=0cc5e2b6 mem=- csr=- trap=- halt=0 mip=-
+--
+1699:pc=800000d0 inst=30200073 next=80000118 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+1700-idle 34
+1701-pc=80000118 inst=02f757b3 next=8000011c rd=15 val=06fac95d mem=- csr=- trap=- halt=0 mip=-
+--
+2012:pc=800000d0 inst=30200073 next=80000118 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+2013-idle 34
+2014-pc=80000118 inst=02f757b3 next=8000011c rd=15 val=1440ad80 mem=- csr=- trap=- halt=0 mip=-
+--
+37477:pc=800000d0 inst=30200073 next=800002f8 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+37478-pc=800002f8 inst=30063073 next=800002fc rd=0 val=00000000 mem=- csr=300:00001880 trap=- halt=0 mip=-
+37479-pc=800002fc inst=8141a683 next=80000300 rd=13 val=00000007 mem=r:800020b8:4:00000007 csr=- trap=- halt=0 mip=-
+--
+37542:pc=800000d0 inst=30200073 next=800002f8 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+37543-pc=800002f8 inst=30063073 next=800002fc rd=0 val=00000000 mem=- csr=300:00001880 trap=- halt=0 mip=-
+37544-pc=800002fc inst=8141a683 next=80000300 rd=13 val=00000008 mem=r:800020b8:4:00000008 csr=- trap=- halt=0 mip=-
+37408-pc=800002ec inst=00800613 next=800002f0 rd=12 val=00000008 mem=- csr=- trap=- halt=0 mip=-
+37409-idle 993
+37410:pc=800002f0 inst=10500073 next=800002f4 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+37411-pc=800002f4 inst=30062073 next=800002f8 rd=0 val=00000000 mem=- csr=300:00001888 trap=- halt=0 mip=00000080
+37412-pc=800002f8 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+--
+37482-pc=80000308 inst=fee6e4e3 next=800002f0 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+37483-idle 974
+37484:pc=800002f0 inst=10500073 next=800002f4 rd=0 val=00000000 mem=- csr=- trap=- halt=0 mip=-
+37485-pc=800002f4 inst=30062073 next=800002f8 rd=0 val=00000000 mem=- csr=300:00001888 trap=- halt=0 mip=00000080
+37486-pc=800002f8 inst=00000000 next=80000044 rd=0 val=00000000 mem=- csr=- trap=80000007:00000000 halt=0 mip=00000080
+54:pc=80000214 inst=0007a703 next=80000218 rd=14 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=-
+55:pc=80000218 inst=0005a603 next=8000021c rd=12 val=00000036 mem=r:0200bff8:4:00000036 csr=- trap=- halt=0 mip=-
+56:pc=8000021c inst=0007a683 next=80000220 rd=13 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=-
+63:pc=80000238 inst=00b72023 next=8000023c rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=-
+64:pc=8000023c inst=00c72223 next=80000240 rd=0 val=00000000 mem=w:02004004:4:00000000 csr=- trap=- halt=0 mip=-
+65:pc=80000240 inst=00d72023 next=80000244 rd=0 val=00000000 mem=w:02004000:4:00000427 csr=- trap=- halt=0 mip=-
+381:pc=8000018c inst=0007a703 next=80000190 rd=14 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=00000080
+382:pc=80000190 inst=0005a603 next=80000194 rd=12 val=0000044e mem=r:0200bff8:4:0000044e csr=- trap=- halt=0 mip=00000080
+383:pc=80000194 inst=0007a683 next=80000198 rd=13 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=00000080
+389:pc=800001ac inst=00b62023 next=800001b0 rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=00000080
+391:pc=800001b4 inst=00f62223 next=800001b8 rd=0 val=00000000 mem=w:02004004:4:00000000 csr=- trap=- halt=0 mip=-
+392:pc=800001b8 inst=00d62023 next=800001bc rd=0 val=00000000 mem=w:02004000:4:0000083f csr=- trap=- halt=0 mip=-
+703:pc=8000018c inst=0007a703 next=80000190 rd=14 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=00000080
+704:pc=80000190 inst=0005a603 next=80000194 rd=12 val=00000866 mem=r:0200bff8:4:00000866 csr=- trap=- halt=0 mip=00000080
+705:pc=80000194 inst=0007a683 next=80000198 rd=13 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=00000080
+711:pc=800001ac inst=00b62023 next=800001b0 rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=00000080
+713:pc=800001b4 inst=00f62223 next=800001b8 rd=0 val=00000000 mem=w:02004004:4:00000000 csr=- trap=- halt=0 mip=-
+714:pc=800001b8 inst=00d62023 next=800001bc rd=0 val=00000000 mem=w:02004000:4:00000c57 csr=- trap=- halt=0 mip=-
+1025:pc=8000018c inst=0007a703 next=80000190 rd=14 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=00000080
+1026:pc=80000190 inst=0005a603 next=80000194 rd=12 val=00000c7e mem=r:0200bff8:4:00000c7e csr=- trap=- halt=0 mip=00000080
+1027:pc=80000194 inst=0007a683 next=80000198 rd=13 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=00000080
+1033:pc=800001ac inst=00b62023 next=800001b0 rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=00000080
+1035:pc=800001b4 inst=00f62223 next=800001b8 rd=0 val=00000000 mem=w:02004004:4:00000000 csr=- trap=- halt=0 mip=-
+1036:pc=800001b8 inst=00d62023 next=800001bc rd=0 val=00000000 mem=w:02004000:4:0000106f csr=- trap=- halt=0 mip=-
+1347:pc=8000018c inst=0007a703 next=80000190 rd=14 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=00000080
+1348:pc=80000190 inst=0005a603 next=80000194 rd=12 val=00001096 mem=r:0200bff8:4:00001096 csr=- trap=- halt=0 mip=00000080
+1349:pc=80000194 inst=0007a683 next=80000198 rd=13 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=00000080
+1355:pc=800001ac inst=00b62023 next=800001b0 rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=00000080
+1357:pc=800001b4 inst=00f62223 next=800001b8 rd=0 val=00000000 mem=w:02004004:4:00000000 csr=- trap=- halt=0 mip=-
+1358:pc=800001b8 inst=00d62023 next=800001bc rd=0 val=00000000 mem=w:02004000:4:00001487 csr=- trap=- halt=0 mip=-
+1669:pc=8000018c inst=0007a703 next=80000190 rd=14 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=00000080
+1670:pc=80000190 inst=0005a603 next=80000194 rd=12 val=000014ae mem=r:0200bff8:4:000014ae csr=- trap=- halt=0 mip=00000080
+1671:pc=80000194 inst=0007a683 next=80000198 rd=13 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=00000080
+1677:pc=800001ac inst=00b62023 next=800001b0 rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=00000080
+1679:pc=800001b4 inst=00f62223 next=800001b8 rd=0 val=00000000 mem=w:02004004:4:00000000 csr=- trap=- halt=0 mip=-
+1680:pc=800001b8 inst=00d62023 next=800001bc rd=0 val=00000000 mem=w:02004000:4:0000189f csr=- trap=- halt=0 mip=-
+1990:pc=800001cc inst=00b62023 next=800001d0 rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=00000080
+1992:pc=800001d4 inst=00f62223 next=800001d8 rd=0 val=00000000 mem=w:02004004:4:ffffffff csr=- trap=- halt=0 mip=-
+1993:pc=800001d8 inst=00d62023 next=800001dc rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=-
+37392:pc=800002ac inst=0007a703 next=800002b0 rd=14 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=-
+37393:pc=800002b0 inst=0005a603 next=800002b4 rd=12 val=000217db mem=r:0200bff8:4:000217db csr=- trap=- halt=0 mip=-
+37394:pc=800002b4 inst=0007a683 next=800002b8 rd=13 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=-
+37401:pc=800002d0 inst=00b72023 next=800002d4 rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=-
+37402:pc=800002d4 inst=00c72223 next=800002d8 rd=0 val=00000000 mem=w:02004004:4:00000000 csr=- trap=- halt=0 mip=-
+37403:pc=800002d8 inst=00d72023 next=800002dc rd=0 val=00000000 mem=w:02004000:4:00021bcc csr=- trap=- halt=0 mip=-
+37447:pc=8000018c inst=0007a703 next=80000190 rd=14 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=00000080
+37448:pc=80000190 inst=0005a603 next=80000194 rd=12 val=00021bf2 mem=r:0200bff8:4:00021bf2 csr=- trap=- halt=0 mip=00000080
+37449:pc=80000194 inst=0007a683 next=80000198 rd=13 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=00000080
+37455:pc=800001ac inst=00b62023 next=800001b0 rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=00000080
+37457:pc=800001b4 inst=00f62223 next=800001b8 rd=0 val=00000000 mem=w:02004004:4:00000000 csr=- trap=- halt=0 mip=-
+37458:pc=800001b8 inst=00d62023 next=800001bc rd=0 val=00000000 mem=w:02004000:4:00021fe3 csr=- trap=- halt=0 mip=-
+37520:pc=800001cc inst=00b62023 next=800001d0 rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=00000080
+37522:pc=800001d4 inst=00f62223 next=800001d8 rd=0 val=00000000 mem=w:02004004:4:ffffffff csr=- trap=- halt=0 mip=-
+37523:pc=800001d8 inst=00d62023 next=800001dc rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=-
+38480:pc=80000354 inst=0007a703 next=80000358 rd=14 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=-
+38481:pc=80000358 inst=00062503 next=8000035c rd=10 val=0002240a mem=r:0200bff8:4:0002240a csr=- trap=- halt=0 mip=-
+38482:pc=8000035c inst=0007a683 next=80000360 rd=13 val=00000000 mem=r:0200bffc:4:00000000 csr=- trap=- halt=0 mip=-
+38486:pc=8000036c inst=00c6a023 next=80000370 rd=0 val=00000000 mem=w:02004000:4:ffffffff csr=- trap=- halt=0 mip=-
+38487:pc=80000370 inst=00e6a223 next=80000374 rd=0 val=00000000 mem=w:02004004:4:00000000 csr=- trap=- halt=0 mip=-
+38488:pc=80000374 inst=00a6a023 next=80000378 rd=0 val=00000000 mem=w:02004000:4:0002240a csr=- trap=- halt=0 mip=-
