@@ -1,0 +1,33 @@
+{
+ "schema": 2,
+ "student": "P76151327",
+ "email": "shawn920430@gmail.com",
+ "head": "d22da1446d69d9723c009ead2fb62dda14b70556",
+ "base": "8b2ae44033fce27072b0cf3b4af1547421ff04fd",
+ "upstream": "cac8a96ce4a35c8754f85b6d3858fe428bfb78c3",
+ "files": [
+  "3-csr-trap/src/main/scala/mycpu/csrtrap/CPU.scala",
+  "3-csr-trap/src/main/scala/mycpu/csrtrap/Clint.scala",
+  "3-csr-trap/src/main/scala/mycpu/csrtrap/CsrFile.scala"
+ ],
+ "change_sha256": "f5504dadc6159d574ad4cfe1690911f58e3f52b0a2e277c5510413eef6d464be",
+ "questions": [
+  {
+   "file": "3-csr-trap/src/main/scala/mycpu/csrtrap/CPU.scala",
+   "line": 339,
+   "exercise": "3.8",
+   "quote": "      c.target_misaligned -> RaisedException(",
+   "prompt": "Why is it written this way and not in a similar way (another operator, width, condition or order)? What would go wrong with the other one?",
+   "answer": "c.target_misaligned 表示這次跳躍或成立的分支，要去的地址沒有對齊。它成立時，就用 Trap.InstMisaligned 回報例外，再把 c.target 這個錯誤地址記到 mtval。不能改成檢查 c.pc，因為現在的地址對齊，不代表要跳去的地址也對齊；改錯就可能漏掉這個例外。"
+  },
+  {
+   "file": "3-csr-trap/src/main/scala/mycpu/csrtrap/CsrFile.scala",
+   "line": 264,
+   "exercise": "3.1",
+   "quote": "    CsrOp.Rw.asUInt -> operand,",
+   "prompt": "Give one input for which this line matters and the value it produces then. Which test or program of the task fails if the line is wrong, and how?",
+   "answer": "例如 cmd.op 是 CsrOp.Rw，原本的 rdata 是 0xF0，operand 是 0x0F，這行會讓 wdata 等於 0x0F，直接覆寫舊值。如果誤寫成 rdata | operand，結果就會變成 0xFF，留下不該保留的舊位元。CsrSpec 裡檢查 RW、RS、RC 寫入值的測試會抓到這個錯誤，因為 RW 的寫入值應該直接等於 operand。"
+  }
+ ],
+ "answered_at": "2026-12-10T20:48:45+0800"
+}
