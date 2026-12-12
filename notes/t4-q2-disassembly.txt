@@ -1,0 +1,31 @@
+
+build/t4-q2/sw/mycpu/rv32im_zicsr/loadaddr.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+80000044 <run_loads>:
+80000044:	ff010113          	addi	sp,sp,-16
+80000048:	80002537          	lui	a0,0x80002
+8000004c:	00812623          	sw	s0,12(sp)
+80000050:	afc50513          	addi	a0,a0,-1284 # 80001afc <slots>
+80000054:	00050393          	mv	t2,a0
+80000058:	00800293          	li	t0,8
+8000005c:	00000313          	li	t1,0
+80000060:	00000013          	nop
+80000064:	00000013          	nop
+
+80000068 <t4_q2_loop>:
+80000068:	0083a583          	lw	a1,8(t2)
+
+8000006c <t4_q2_consumer>:
+8000006c:	0005a403          	lw	s0,0(a1)
+80000070:	00000013          	nop
+80000074:	00000013          	nop
+80000078:	00830333          	add	t1,t1,s0
+8000007c:	fff28293          	addi	t0,t0,-1
+80000080:	00000013          	nop
+80000084:	00000013          	nop
+
+80000088 <t4_q2_branch>:
+80000088:	fe0290e3          	bnez	t0,80000068 <t4_q2_loop>

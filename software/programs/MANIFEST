@@ -46,3 +46,4 @@ quiz-nn    user     T1
 quiz-enc   user     T1
 irqdiv privileged T3
 perfown privileged T3
+loadaddr user T4
