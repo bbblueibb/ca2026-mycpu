@@ -1,0 +1,27 @@
+make: Entering directory '/home/shawn/ca2026-mycpu/4-pipeline'
+  PREDICT T4.Q1: notes/t4-q1.md at f0133190b1, pushed
+/home/shawn/ca2026-mycpu/build/t4-stall-i2-d4/Vsim +elf=/home/shawn/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/dhrystone.elf +max-cycles=500000000 +stamp='id=P76151327 email=shawn920430@gmail.com head=f0133190b195 nonce=c00644ecb3a9 pred=T4.Q1@f0133190b1' +retire-log=/home/shawn/ca2026-mycpu/build/logs/t4-q1-i2-d4-retire.log
+perf: hpm cycles=921117 instret=243041 events=0,43509,0,118000,87018,87018,386012,28
+Dhrystone(1.1-mc), 500 passes
+IntGlob                    5
+BoolGlob                   1
+Char1Glob                  65
+Char2Glob                  66
+Array1Glob[8]              7
+Array2Glob[8][7]           510
+PtrGlb->Discr              0
+PtrGlb->EnumComp           2
+PtrGlb->IntComp            17
+PtrGlb->StringComp         DHRYSTONE PROGRAM, SOME STRING
+PtrGlbNext->Discr          0
+PtrGlbNext->EnumComp       1
+PtrGlbNext->IntComp        18
+PtrGlbNext->StringComp     DHRYSTONE PROGRAM, SOME STRING
+PtrComp same in both       1
+perf: cycles 921057
+perf: instret 243020
+perf: cycles/loop 1842
+perf: DMIPS/MHz*1000 308
+check: PASS
+cycles=1023706 instret=273369
+make: Leaving directory '/home/shawn/ca2026-mycpu/4-pipeline'

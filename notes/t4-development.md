@@ -79,3 +79,13 @@ Benchmark data is in t4-bench.csv.
 
 Use hpm_cycles and hpm_instret together when checking the HPM cycle
 partition; do not mix these with counters from a different interval.
+
+## Q1 follow-up
+
+The initial sections above describe the baseline checkpoint.
+Q1 prediction f0133190b195 was pushed before the assigned run.
+The measured wait events match the prediction. Trace comparison
+and disassembly explain 1500 fewer data-hazard cycles.
+The assigned trace passes the golden-model comparison.
+See t4-q1-results.md for the measurements and evidence.
+Q2 and Q3 remain to be completed.
