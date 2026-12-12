@@ -1,0 +1,4 @@
+sra
+no-forward-mem
+no-flush
+mtip-bit5
