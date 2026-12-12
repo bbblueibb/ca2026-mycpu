@@ -1,0 +1,5 @@
+make: Entering directory '/home/shawn/ca2026-mycpu/4-pipeline'
+/home/shawn/ca2026-mycpu/build/t4-stall/Vsim +elf=/home/shawn/ca2026-mycpu/build/t4-q2/sw/mycpu/rv32im_zicsr/loadaddr.elf +max-cycles=500000000 +stamp='id=P76151327 email=shawn920430@gmail.com head=e9092ff9103e nonce=8131cf95e14d' +retire-log=/home/shawn/ca2026-mycpu/build/logs/t4-q2-Stall-retire.log
+loadaddr: 56
+cycles=1035 instret=520
+make: Leaving directory '/home/shawn/ca2026-mycpu/4-pipeline'

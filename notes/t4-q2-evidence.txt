@@ -1,0 +1,26 @@
+Stall: first load pair; zero-based cycles
+cycle=64 idle_before=0 pc=80000060 inst=00000013 next=80000064 rd=0 val=00000000 mem=-
+cycle=65 idle_before=0 pc=80000064 inst=00000013 next=80000068 rd=0 val=00000000 mem=-
+cycle=66 idle_before=0 pc=80000068 inst=0083a583 next=8000006c rd=11 val=80001d10 mem=r:80001b04:4:80001d10
+cycle=69 idle_before=2 pc=8000006c inst=0005a403 next=80000070 rd=8 val=00000007 mem=r:80001d10:4:00000007
+cycle=70 idle_before=0 pc=80000070 inst=00000013 next=80000074 rd=0 val=00000000 mem=-
+cycle=71 idle_before=0 pc=80000074 inst=00000013 next=80000078 rd=0 val=00000000 mem=-
+cycle=72 idle_before=0 pc=80000078 inst=00830333 next=8000007c rd=6 val=00000007 mem=-
+
+Forward: first load pair; zero-based cycles
+cycle=49 idle_before=0 pc=80000060 inst=00000013 next=80000064 rd=0 val=00000000 mem=-
+cycle=50 idle_before=0 pc=80000064 inst=00000013 next=80000068 rd=0 val=00000000 mem=-
+cycle=51 idle_before=0 pc=80000068 inst=0083a583 next=8000006c rd=11 val=80001d10 mem=r:80001b04:4:80001d10
+cycle=53 idle_before=1 pc=8000006c inst=0005a403 next=80000070 rd=8 val=00000007 mem=r:80001d10:4:00000007
+cycle=54 idle_before=0 pc=80000070 inst=00000013 next=80000074 rd=0 val=00000000 mem=-
+cycle=55 idle_before=0 pc=80000074 inst=00000013 next=80000078 rd=0 val=00000000 mem=-
+cycle=56 idle_before=0 pc=80000078 inst=00830333 next=8000007c rd=6 val=00000007 mem=-
+
+EarlyBranch: first load pair; zero-based cycles
+cycle=44 idle_before=0 pc=80000060 inst=00000013 next=80000064 rd=0 val=00000000 mem=-
+cycle=45 idle_before=0 pc=80000064 inst=00000013 next=80000068 rd=0 val=00000000 mem=-
+cycle=46 idle_before=0 pc=80000068 inst=0083a583 next=8000006c rd=11 val=80001d10 mem=r:80001b04:4:80001d10
+cycle=48 idle_before=1 pc=8000006c inst=0005a403 next=80000070 rd=8 val=00000007 mem=r:80001d10:4:00000007
+cycle=49 idle_before=0 pc=80000070 inst=00000013 next=80000074 rd=0 val=00000000 mem=-
+cycle=50 idle_before=0 pc=80000074 inst=00000013 next=80000078 rd=0 val=00000000 mem=-
+cycle=51 idle_before=0 pc=80000078 inst=00830333 next=8000007c rd=6 val=00000007 mem=-

@@ -107,3 +107,13 @@ The matrix is:
 
 Full logs, the mutant list and t4-mutant-status.csv are preserved
 in t4-validation/. Nonzero exits here are expected test failures.
+
+## Q2 follow-up
+
+Prediction e9092ff9103e was pushed before running loadaddr.
+All three loop timing predictions matched. Waveforms confirmed
+two stalled cycles in Stall and one in each forwarding variant.
+All three complete retire logs passed the golden-model comparison.
+The waveform extraction parser was corrected to accept signal
+identifiers containing #. See t4-q2-results.md for the evidence.
+Q3 remains to be completed.

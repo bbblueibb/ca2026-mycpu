@@ -1,0 +1,23 @@
+
+Stall:
+consumer gaps: [2, 2, 2, 2, 2, 2, 2, 2]
+taken-branch gaps: [2, 2, 2, 2, 2, 2, 2]
+loop: first_cycle=66, last_cycle=167
+records=72, stalls=16, flushes=14, cycles=102
+whole run: cycles=1035, instret=520
+
+Forward:
+consumer gaps: [1, 1, 1, 1, 1, 1, 1, 1]
+taken-branch gaps: [2, 2, 2, 2, 2, 2, 2]
+loop: first_cycle=51, last_cycle=144
+records=72, stalls=8, flushes=14, cycles=94
+whole run: cycles=894, instret=520
+
+EarlyBranch:
+consumer gaps: [1, 1, 1, 1, 1, 1, 1, 1]
+taken-branch gaps: [1, 1, 1, 1, 1, 1, 1]
+loop: first_cycle=46, last_cycle=132
+records=72, stalls=8, flushes=7, cycles=87
+whole run: cycles=828, instret=520
+
+All three loop predictions match.
