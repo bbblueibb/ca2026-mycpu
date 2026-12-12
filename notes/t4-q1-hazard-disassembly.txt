@@ -1,0 +1,36 @@
+
+build/sw/mycpu/rv32im_zicsr/dhrystone.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+80000680 <Proc1+0x78>:
+80000680:	00500713          	li	a4,5
+80000684:	02d7a623          	sw	a3,44(a5)
+80000688:	00042783          	lw	a5,0(s0)
+8000068c:	00e42623          	sw	a4,12(s0)
+80000690:	00f7a023          	sw	a5,0(a5)
+
+build/sw/mycpu/rv32im_zicsr/dhrystone.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+8000045c <Proc3>:
+8000045c:	8101a603          	lw	a2,-2032(gp) # 800027e8 <PtrGlb>
+80000460:	02060063          	beqz	a2,80000480 <Proc3+0x24>
+80000464:	00062703          	lw	a4,0(a2)
+80000468:	81c1a583          	lw	a1,-2020(gp) # 800027f4 <IntGlob>
+8000046c:	00e52023          	sw	a4,0(a0)
+
+build/sw/mycpu/rv32im_zicsr/dhrystone.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+80000748 <Proc1+0x140>:
+80000748:	00a00593          	li	a1,10
+8000074c:	00e7a023          	sw	a4,0(a5)
+80000750:	00042603          	lw	a2,0(s0)
+80000754:	01812403          	lw	s0,24(sp)
+80000758:	00c62503          	lw	a0,12(a2)
