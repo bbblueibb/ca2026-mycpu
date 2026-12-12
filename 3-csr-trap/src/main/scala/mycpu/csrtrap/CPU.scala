@@ -196,7 +196,7 @@ class CPU(
   // `csr.io.irq.wake` says that an enabled interrupt is pending (`InterruptRequest`; Privileged
   // spec §3.3.3, "Wait for Interrupt"; handout §T3.3).
   completes := fetched && !take_interrupt &&
-    memory.io.done && execute.io.done &&
+    (!memory.io.enable || memory.io.done) && execute.io.done &&
     (!sys.wfi || csr.io.irq.wake)
 
   when(fetched && sys.wfi &&

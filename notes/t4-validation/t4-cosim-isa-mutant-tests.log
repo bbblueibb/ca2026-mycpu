@@ -1,0 +1,80 @@
+[info] welcome to sbt 1.13.1 (Ubuntu Java 17.0.21.1)
+[info] loading settings for project ca2026-mycpu-build from plugins.sbt...
+[info] loading project definition from /home/shawn/ca2026-mycpu/project
+[info] loading settings for project root from build.sbt...
+[info] set current project to ca2026-mycpu (in build file:/home/shawn/ca2026-mycpu/)
+[info] CoSimSpec:
+[info] RiscvTestsSpec:
+[info] The Stall pipeline
+[info] The Stall pipeline
+[info] - should pass every rv32ui, rv32um and t3mi test
+[info]   + rv32ui: 40 of 40 passed
+[info]   + rv32um: 8 of 8 passed
+[info]   + t3mi: 9 of 9 passed
+[info] The Forward pipeline
+[info] - should pass every rv32ui, rv32um and t3mi test
+[info]   + rv32ui: 40 of 40 passed
+[info]   + rv32um: 8 of 8 passed
+[info]   + t3mi: 9 of 9 passed
+[info] The EarlyBranch pipeline
+[info] - should pass every rv32ui, rv32um and t3mi test
+[info]   + rv32ui: 40 of 40 passed
+[info]   + rv32um: 8 of 8 passed
+[info]   + t3mi: 9 of 9 passed
+[info] MutantSpec:
+[info] The Forward pipeline with mutant sra
+[info] - should fail a riscv-test
+[info]   + first failure: rv32ui-lui: instruction 10 (cycle 20):
+[info] The Forward pipeline with mutant mtip-bit5
+[info] - should fail a riscv-test
+[info]   + first failure: t3mi-mtip: instruction 34 (cycle 61):
+[info] The Forward pipeline with mutant no-forward-mem
+[info] - should fail a riscv-test
+[info]   + first failure: rv32ui-add: instruction 1 (cycle 5):
+[info] The EarlyBranch pipeline with mutant no-forward-mem
+[info] - should fail a riscv-test
+[info]   + first failure: rv32ui-add: instruction 1 (cycle 5):
+[info] The Stall pipeline with mutant no-flush
+[info] - should fail a riscv-test
+[info]   + first failure: rv32ui-add: instruction 132 (cycle 246):
+[info] The Forward pipeline with mutant no-flush
+[info] - should fail a riscv-test
+[info]   + first failure: rv32ui-add: instruction 132 (cycle 142):
+[info] - should run the short C programs, with M and without, as the golden model does
+[info]   + jit: 795 records in 1499 cycles
+[info]   + quicksort: 25609 records in 44838 cycles
+[info]   + sb: 10040 records in 22088 cycles
+[info]   + strings: 8573 records in 20989 cycles
+[info]   + ecall: 4753 records in 8492 cycles
+[info]   + irqtrap: 31558 records in 63222 cycles
+[info]   + quicksort: 31240 records in 53771 cycles
+[info] - should run the random programs of VER-05: 500 programs with M and CSR instructions, as the golden model does
+[info]   + seeds 0 to 499: 160303 records in 524976 cycles, 10908 CSR writes, 8198 divisions
+[info] The Forward pipeline
+[info] - should run the short C programs, with M and without, as the golden model does
+[info]   + jit: 795 records in 1247 cycles
+[info]   + quicksort: 25609 records in 33717 cycles
+[info]   + sb: 10040 records in 18554 cycles
+[info]   + strings: 8573 records in 17118 cycles
+[info]   + ecall: 4753 records in 6743 cycles
+[info]   + irqtrap: 31558 records in 43780 cycles
+[info]   + quicksort: 31240 records in 41690 cycles
+[info] - should run the random programs of VER-05: 500 programs with M and CSR instructions, as the golden model does
+[info]   + seeds 0 to 499: 160303 records in 458081 cycles, 10908 CSR writes, 8198 divisions
+[info] The EarlyBranch pipeline
+[info] - should run the short C programs, with M and without, as the golden model does
+[info]   + jit: 795 records in 1129 cycles
+[info]   + quicksort: 25609 records in 31368 cycles
+[info]   + sb: 10040 records in 17482 cycles
+[info]   + strings: 8573 records in 16252 cycles
+[info]   + ecall: 4753 records in 6481 cycles
+[info]   + irqtrap: 31558 records in 40247 cycles
+[info]   + quicksort: 31240 records in 37913 cycles
+[info] - should run the random programs of VER-05: 500 programs with M and CSR instructions, as the golden model does
+[info]   + seeds 0 to 499: 160307 records in 448620 cycles, 10908 CSR writes, 8199 divisions
+[info] Run completed in 17 minutes, 35 seconds.
+[info] Total number of tests run: 15
+[info] Suites: completed 3, aborted 0
+[info] Tests: succeeded 15, failed 0, canceled 0, ignored 0, pending 0
+[info] All tests passed.
+[success] Total time: 1057 s (0:17:37.0), completed Dec 12, 2026, 11:18:29 PM
