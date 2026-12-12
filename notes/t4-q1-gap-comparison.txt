@@ -1,0 +1,28 @@
+Matched instruction records: 243041
+Baseline HPM cycles: 449587
+Assigned HPM cycles: 921117
+Residual after RAM and redirect waits: -1500
+PC 0x80000690: occurrences=500, baseline_idle=1, assigned_idle=4, expected_extra=4, residual_each=-1, total=-500
+PC 0x8000046c: occurrences=500, baseline_idle=1, assigned_idle=4, expected_extra=4, residual_each=-1, total=-500
+PC 0x80000758: occurrences=500, baseline_idle=1, assigned_idle=4, expected_extra=4, residual_each=-1, total=-500
+
+First matching context for PC 0x80000690
+pc=80000680 inst=00500713 base_cycle=17519 wait_cycle=35002 base_idle=0 wait_idle=0 mem=-
+pc=80000684 inst=02d7a623 base_cycle=17521 wait_cycle=35008 base_idle=1 wait_idle=5 mem=w:8000519c:4:0000474e
+pc=80000688 inst=00042783 base_cycle=17522 wait_cycle=35013 base_idle=0 wait_idle=4 mem=r:800051a0:4:80005170
+pc=8000068c inst=00e42623 base_cycle=17523 wait_cycle=35018 base_idle=0 wait_idle=4 mem=w:800051ac:4:00000005
+pc=80000690 inst=00f7a023 base_cycle=17525 wait_cycle=35023 base_idle=1 wait_idle=4 mem=w:80005170:4:80005170
+
+First matching context for PC 0x8000046c
+pc=8000045c inst=8101a603 base_cycle=17531 wait_cycle=35043 base_idle=2 wait_idle=8 mem=r:800027e8:4:800051a0
+pc=80000460 inst=02060063 base_cycle=17534 wait_cycle=35046 base_idle=2 wait_idle=2 mem=-
+pc=80000464 inst=00062703 base_cycle=17535 wait_cycle=35051 base_idle=0 wait_idle=4 mem=r:800051a0:4:80005170
+pc=80000468 inst=81c1a583 base_cycle=17536 wait_cycle=35056 base_idle=0 wait_idle=4 mem=r:800027f4:4:00000005
+pc=8000046c inst=00e52023 base_cycle=17538 wait_cycle=35061 base_idle=1 wait_idle=4 mem=w:80005170:4:80005170
+
+First matching context for PC 0x80000758
+pc=80000748 inst=00a00593 base_cycle=17620 wait_cycle=35239 base_idle=0 wait_idle=0 mem=-
+pc=8000074c inst=00e7a023 base_cycle=17621 wait_cycle=35244 base_idle=0 wait_idle=4 mem=w:80005170:4:80005170
+pc=80000750 inst=00042603 base_cycle=17622 wait_cycle=35249 base_idle=0 wait_idle=4 mem=r:800051a0:4:80005170
+pc=80000754 inst=01812403 base_cycle=17623 wait_cycle=35254 base_idle=0 wait_idle=4 mem=r:803fff48:4:00000000
+pc=80000758 inst=00c62503 base_cycle=17625 wait_cycle=35259 base_idle=1 wait_idle=4 mem=r:8000517c:4:00000006

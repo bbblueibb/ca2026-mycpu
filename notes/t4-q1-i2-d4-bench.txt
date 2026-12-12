@@ -1,0 +1,20 @@
+make: Entering directory '/home/shawn/ca2026-mycpu/4-pipeline'
+  PREDICT T4.Q1: notes/t4-q1.md at f0133190b1, pushed
+  TOPGEN   pipeline/runMain mycpu.pipeline.Emit /home/shawn/ca2026-mycpu/build/t4-stall-i2-d4/gen uartDivider=16 variant=Stall divLatency=34 tickDivisor=1 iWait=2 dWait=4
+  PREDICT T4.Q1: notes/t4-q1.md at f0133190b1, pushed
+  VERILATE /home/shawn/ca2026-mycpu/build/t4-stall-i2-d4/Vsim
+  CXXWARN  main.cpp elf.cpp obs.cpp uart.cpp vga.cpp phone.cpp
+  PREDICT T4.Q1: notes/t4-q1.md at f0133190b1, pushed
+task  variant      arch          benchmark         cycles   instret  cpi    score  score_unit         run_cycles  run_instret  run_cpi  exit  hpm_cycles  hpm_instret  hpm1    hpm2    hpm3  hpm4    hpm5    hpm6    hpm7     hpm8
+T4    Stall+i2+d4  rv32im_zicsr  dhrystone         921057   243020   3.790  308    DMIPS/MHz*1000     1023706     273369       3.745    0     921117      243041       0       43509   0     118000  87018   87018   386012   28
+T4    Stall+i2+d4  rv32im_zicsr  duremark          3192904  921133   3.466  6263   DureMark/MHz*1000  3266183     941369       3.470    0     3193309     921147       0       142033  0     383438  284066  284066  1320540  52
+T4    Stall+i2+d4  rv32im_zicsr  qrcode-table-L    1962712  630122   3.115  -      -                  10106343    3217266      3.141    0     1962738     630138       92174   83410   0     386424  166820  166820  520328   34
+T4    Stall+i2+d4  rv32im_zicsr  qrcode-table-M    1990334  637716   3.121  -      -                  10106343    3217266      3.141    0     1990360     637732       92548   83770   0     390250  167540  167540  534716   34
+T4    Stall+i2+d4  rv32im_zicsr  qrcode-table-Q    2590802  825486   3.139  -      -                  10106343    3217266      3.141    0     2590828     825502       133824  108706  0     508756  217412  217412  687888   34
+T4    Stall+i2+d4  rv32im_zicsr  qrcode-table-H    3214909  1023198  3.142  -      -                  10106343    3217266      3.141    0     3214935     1023214      176936  134044  0     635155  268088  268088  843420   34
+T4    Stall+i2+d4  rv32im_zicsr  qrcode-bitwise-L  2094481  695003   3.014  -      -                  10871468    3599084      3.021    0     2094507     695019       92170   93366   0     424208  186732  186732  509612   34
+T4    Stall+i2+d4  rv32im_zicsr  qrcode-bitwise-M  2209537  746678   2.959  -      -                  10871468    3599084      3.021    0     2209563     746694       92544   100215  0     450355  200430  200430  519076   34
+T4    Stall+i2+d4  rv32im_zicsr  qrcode-bitwise-Q  2834489  946013   2.996  -      -                  10871468    3599084      3.021    0     2834515     946029       133820  126946  0     575876  253892  253892  670972   34
+T4    Stall+i2+d4  rv32im_zicsr  qrcode-bitwise-H  3395066  1114075  3.047  -      -                  10871468    3599084      3.021    0     3395092     1114091      176932  147078  0     685803  294156  294156  829920   34
+bench-run: wrote /home/shawn/ca2026-mycpu/build/bench/t4-q1.csv
+make: Leaving directory '/home/shawn/ca2026-mycpu/4-pipeline'
