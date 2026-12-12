@@ -1,0 +1,53 @@
+[info] welcome to sbt 1.13.1 (Ubuntu Java 17.0.21.1)
+[info] loading settings for project ca2026-mycpu-build from plugins.sbt...
+[info] loading project definition from /home/shawn/ca2026-mycpu/project
+[info] loading settings for project root from build.sbt...
+[info] set current project to ca2026-mycpu (in build file:/home/shawn/ca2026-mycpu/)
+[info] CounterSpec:
+[info] The Stall pipeline
+[info] PreciseTrapSpec:
+[info] The Stall pipeline
+[info] - should count exactly: minstret, the partition of the lost cycles, and the divider
+[info] The Forward pipeline
+[info] - should count exactly: minstret, the partition of the lost cycles, and the divider
+[info] The EarlyBranch pipeline
+[info] - should keep its traps precise, its CSR effects ordered and its divisions restartable
+[info]   + the interrupt landed on after, divide, putc, store; 33 times during the division
+[info] The Forward pipeline
+[info] - should count exactly: minstret, the partition of the lost cycles, and the divider
+[info] The Forward pipeline with wait states
+[warn] 4-pipeline/src/main/scala/mycpu/pipeline/WaitStates.scala 51:40: [W004] Dynamic index with width 1 is too wide for Vec of size 1 (expected index width 0).
+[warn] 4-pipeline/src/main/scala/mycpu/pipeline/WaitStates.scala 83:35: [W004] Dynamic index with width 1 is too wide for Vec of size 1 (expected index width 0).
+[warn] 4-pipeline/src/main/scala/mycpu/pipeline/WaitStates.scala 87:27: [W004] Dynamic index with width 1 is too wide for Vec of size 1 (expected index width 0).
+[warn] 4-pipeline/src/main/scala/mycpu/pipeline/WaitStates.scala 92:11: [W004] Dynamic index with width 1 is too wide for Vec of size 1 (expected index width 0).
+[warn] There were 4 warning(s) during hardware elaboration.
+[info] - should charge the waits for memory to the I-side and D-side events
+[info] PipeProbesSpec:
+[info] The pipe probes of the Stall pipeline
+[info] - should keep its traps precise, its CSR effects ordered and its divisions restartable
+[info]   + the interrupt landed on after, divide, putc, store; 33 times during the division
+[info] The EarlyBranch pipeline
+[info] - should count HazardSpec's stalls and flushes on the hazards program
+[info]   + stalls 2 1 2 1 2 2 2 2 1 2 2 1 2 2 2 0 0 0 0 0 0; flushes 0 0 0 0 0 0 0 0 0 2 0 0 2 2 2 0 0 0 0 2 2
+[info] The pipe probes of the Forward pipeline
+[info] - should keep its traps precise, its CSR effects ordered and its divisions restartable
+[info]   + the interrupt landed on after, divide, putc, store; 33 times during the division
+[info] - should count HazardSpec's stalls and flushes on the hazards program
+[info]   + stalls 0 0 1 0 1 1 0 0 0 0 1 0 1 1 0 0 0 0 0 0 0; flushes 0 0 0 0 0 0 0 0 0 2 0 0 2 2 2 0 0 0 0 2 2
+[info] The pipe probes of the EarlyBranch pipeline
+[info] - should count HazardSpec's stalls and flushes on the hazards program
+[info]   + stalls 0 0 1 0 1 1 0 1 0 1 2 1 2 2 1 0 0 0 0 0 0; flushes 0 0 0 0 0 0 0 0 0 1 0 0 1 1 1 0 0 0 0 1 1
+[info] The pipe probes of the Forward pipeline with wait states
+[warn] 4-pipeline/src/main/scala/mycpu/pipeline/WaitStates.scala 51:40: [W004] Dynamic index with width 1 is too wide for Vec of size 1 (expected index width 0).
+[warn] 4-pipeline/src/main/scala/mycpu/pipeline/WaitStates.scala 83:35: [W004] Dynamic index with width 1 is too wide for Vec of size 1 (expected index width 0).
+[warn] 4-pipeline/src/main/scala/mycpu/pipeline/WaitStates.scala 87:27: [W004] Dynamic index with width 1 is too wide for Vec of size 1 (expected index width 0).
+[warn] 4-pipeline/src/main/scala/mycpu/pipeline/WaitStates.scala 92:11: [W004] Dynamic index with width 1 is too wide for Vec of size 1 (expected index width 0).
+[warn] There were 4 warning(s) during hardware elaboration.
+[info] - should show MEM and EX waiting for the data port
+[info]   + stall cycles: MEM 198, EX 114
+[info] Run completed in 48 seconds, 117 milliseconds.
+[info] Total number of tests run: 11
+[info] Suites: completed 3, aborted 0
+[info] Tests: succeeded 11, failed 0, canceled 0, ignored 0, pending 0
+[info] All tests passed.
+[success] Total time: 50 s, completed Dec 12, 2026, 10:25:27 PM
