@@ -1,0 +1,36 @@
+{
+ "schema": 2,
+ "student": "P76151327",
+ "email": "shawn920430@gmail.com",
+ "head": "f7ccabb4bd5386a3da2f1514e959436de838c693",
+ "base": "d22da1446d69d9723c009ead2fb62dda14b70556",
+ "upstream": "cac8a96ce4a35c8754f85b6d3858fe428bfb78c3",
+ "files": [
+  "1-single-cycle/src/main/scala/mycpu/singlecycle/MemoryAccess.scala",
+  "3-csr-trap/src/main/scala/mycpu/csrtrap/CPU.scala",
+  "4-pipeline/src/main/scala/mycpu/pipeline/CPU.scala",
+  "4-pipeline/src/main/scala/mycpu/pipeline/Fetch.scala",
+  "4-pipeline/src/main/scala/mycpu/pipeline/Hazard.scala",
+  "4-pipeline/src/main/scala/mycpu/pipeline/Stage.scala"
+ ],
+ "change_sha256": "8583ada5d07bf82e4839b589dfb9f04f52cfe459a8afc9c6f9dfb8ccd2743929",
+ "questions": [
+  {
+   "file": "4-pipeline/src/main/scala/mycpu/pipeline/Fetch.scala",
+   "line": 97,
+   "exercise": "4.8",
+   "quote": "    expected_pc := io.redirect.bits",
+   "prompt": "Why is it written this way and not in a similar way (another operator, width, condition or order)? What would go wrong with the other one?",
+   "answer": "flush 成立時，代表 CPU 要改走新的路徑。expected_pc 用來標記下一筆要保留的取指回應，所以要設成 io.redirect.bits，也就是新的目標位址。如果改成 expected_pc := pc，拿到的會是更新前的舊位址，讓新指令配上錯誤的 PC；如果設成目標加 4，也會錯一條指令，因為第一筆新指令就是目標位址上的那條。"
+  },
+  {
+   "file": "4-pipeline/src/main/scala/mycpu/pipeline/Hazard.scala",
+   "line": 82,
+   "exercise": "4.2",
+   "quote": "      io.stall := io.id.valid &&",
+   "prompt": "Give one input for which this line matters and the value it produces then. Which test or program of the task fails if the line is wrong, and how?",
+   "answer": "例如在 Variant.Stall，io.id.valid 是 1，但 reads(io.ex) 和 reads(io.mem) 都是 0，表示 ID 有指令，而且沒有等待前面指令的結果，這時 io.stall 應該是 0。例如 add a1,t1,t1 後面接 add s0,t1,t1，第二條不需要第一條的 a1。如果把 && 寫成 ||，只要 ID 有指令就會一直停住。HazardSpec 的 Stall 版本測試就會失敗，因為指令卡在 ID，無法完成。"
+  }
+ ],
+ "answered_at": "2026-12-12T23:55:09+0800"
+}
