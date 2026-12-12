@@ -1,0 +1,10 @@
+Source: build/logs/t4-q1-baseline-retire.log
+Window: after counter release, through counter freeze
+cycles: 449587
+instret: 243041
+ram_reads: 58000
+ram_writes: 38503
+taken_branches: 27999
+jumps: 15510
+RAM accesses: 96503
+Redirects: 43509
