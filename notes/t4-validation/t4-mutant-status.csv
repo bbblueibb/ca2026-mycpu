@@ -1,0 +1,11 @@
+variant,mutant,make_exit,detected
+Stall,sra,2,yes
+Stall,no-flush,2,yes
+Stall,mtip-bit5,2,yes
+Forward,sra,2,yes
+Forward,no-forward-mem,2,yes
+Forward,no-flush,2,yes
+Forward,mtip-bit5,2,yes
+EarlyBranch,sra,2,yes
+EarlyBranch,no-forward-mem,2,yes
+EarlyBranch,mtip-bit5,2,yes

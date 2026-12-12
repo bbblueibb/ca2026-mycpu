@@ -47,7 +47,7 @@ Regression results:
 - Total pipeline tests: 44 passed across 10 suites.
 - Each variant passed 40 rv32ui, 8 rv32um and 9 t3mi cases.
 - Each variant passed 500 random programs against the golden model.
-- All six applicable mutant/variant test combinations were detected.
+- All six combinations exercised by MutantSpec were detected.
 - Verilator lint passed without warnings on all three default models.
 - Expected-output checks: 22 programs passed per variant.
 - rv32emu comparison: 17 user programs passed per variant.
@@ -89,3 +89,21 @@ and disassembly explain 1500 fewer data-hazard cycles.
 The assigned trace passes the golden-model comparison.
 See t4-q1-results.md for the measurements and evidence.
 Q2 and Q3 remain to be completed.
+
+## Independent instruction and mutant checks
+
+Normal make test-riscv-tests runs passed all three variants,
+with 40 rv32ui, 8 rv32um and 9 t3mi cases per variant.
+The three normal invocations repeated the same coverage.
+
+Independent fault injection then covered all ten applicable
+mutant/variant combinations. Every run returned make exit code 2,
+reported failed tests and included the requested variant.
+
+The matrix is:
+- sra and mtip-bit5: all three variants.
+- no-forward-mem: Forward and EarlyBranch.
+- no-flush: Stall and Forward.
+
+Full logs, the mutant list and t4-mutant-status.csv are preserved
+in t4-validation/. Nonzero exits here are expected test failures.
