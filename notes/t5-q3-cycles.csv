@@ -1,0 +1,3 @@
+destination,address,first_cycle,last_cycle,instructions,stores,cycles,predicted_cycles,cycles_per_store,first_store_cycle,within_burst_intervals
+RAM,0x80001d94,83,264,97,64,182,182,2.84375,85,2:56
+Palette,0x2000007c,282,527,97,64,246,246,3.84375,285,3:56

@@ -92,3 +92,21 @@ the blocked B-response trace without changing the test.
 
 See t5-q2-results.md and t5-checker-results.md.
 Q3 and the remaining whole-system checks are still pending.
+
+## Q3 results
+
+Prediction 8c343f27be0e was pushed before execution.
+The 64 RAM stores matched 182 window cycles and two-cycle
+completion intervals. The 64 palette stores matched 246
+window cycles and three-cycle completion intervals.
+
+The complete program passed the SoC golden-model comparison.
+The palette waveform confirmed the two-cycle response delay.
+
+The prediction's READY values in the B-response cycle were
+incorrect. The results explain the crossbar grant that keeps
+them low when no new data-master write is offered.
+The original prediction remains unchanged.
+
+Q1-Q3 experiments are complete. The remaining whole-system
+checks and the final English HackMD note are still pending.
