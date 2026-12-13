@@ -1,0 +1,5 @@
+Source: build/logs/t5-q2-w4-retire.log
+First RAM load retirement cycle: 66714
+pc=80000bb8 inst=8081a503 next=80000bbc rd=10 val=80005170 mem=r:800027e0:4:80005170 csr=- trap=- halt=0 mip=-
+Suggested trace start: 66690
+Suggested window end: 66730

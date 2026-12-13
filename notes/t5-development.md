@@ -78,3 +78,17 @@ Both complete retire logs passed the T5 golden-model comparison.
 See t5-q1-results.md and t5-q1.csv for the separate measurement
 intervals and results. The original prediction is unchanged.
 Q2, Q3 and the remaining validation work are still pending.
+
+## Q2 results and checker trace
+
+The assigned Forward RAM_WAIT=4 run passed the benchmark and
+golden-model checks. Data waits matched the prediction exactly.
+The measured HPM span exceeded the throughput estimate by
+14500 cycles, approximately 1.01 percent.
+
+An instruction read and a data read both showed five-cycle
+response latency. A separate existing checker test produced
+the blocked B-response trace without changing the test.
+
+See t5-q2-results.md and t5-checker-results.md.
+Q3 and the remaining whole-system checks are still pending.
