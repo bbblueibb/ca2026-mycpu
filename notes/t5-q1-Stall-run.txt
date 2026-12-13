@@ -1,0 +1,28 @@
+make: Entering directory '/home/shawn/ca2026-mycpu/5-soc'
+  VERILATE /home/shawn/ca2026-mycpu/build/t5-stall/Vsim
+  CXXWARN  main.cpp elf.cpp obs.cpp uart.cpp vga.cpp phone.cpp
+/home/shawn/ca2026-mycpu/build/t5-stall/Vsim +elf=/home/shawn/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/dhrystone.elf +max-cycles=500000000 +stamp='id=P76151327 email=shawn920430@gmail.com head=4e887689784c nonce=c45481751f9c' +retire-log=/home/shawn/ca2026-mycpu/build/logs/t5-q1-Stall-retire.log
+perf: hpm cycles=588099 instret=243041 events=0,43509,0,118000,87018,43509,96503,28
+Dhrystone(1.1-mc), 500 passes
+IntGlob                    5
+BoolGlob                   1
+Char1Glob                  65
+Char2Glob                  66
+Array1Glob[8]              7
+Array2Glob[8][7]           510
+PtrGlb->Discr              0
+PtrGlb->EnumComp           2
+PtrGlb->IntComp            17
+PtrGlb->StringComp         DHRYSTONE PROGRAM, SOME STRING
+PtrGlbNext->Discr          0
+PtrGlbNext->EnumComp       1
+PtrGlbNext->IntComp        18
+PtrGlbNext->StringComp     DHRYSTONE PROGRAM, SOME STRING
+PtrComp same in both       1
+perf: cycles 588045
+perf: instret 243020
+perf: cycles/loop 1176
+perf: DMIPS/MHz*1000 483
+check: PASS
+cycles=661666 instret=273354
+make: Leaving directory '/home/shawn/ca2026-mycpu/5-soc'
