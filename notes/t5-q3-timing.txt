@@ -1,0 +1,25 @@
+
+RAM:
+store address: 0x80001d94
+window: 83..264 inclusive
+instructions=97, stores=64
+cycles=182, predicted=182
+window cycles/store=2.84375
+within-burst completion intervals: {2: 56}
+timing prediction matches: True
+first store retirement cycle: 85
+suggested waveform window: 77 .. 113
+
+Palette:
+store address: 0x2000007c
+window: 282..527 inclusive
+instructions=97, stores=64
+cycles=246, predicted=246
+window cycles/store=3.84375
+within-burst completion intervals: {3: 56}
+timing prediction matches: True
+first store retirement cycle: 285
+suggested waveform window: 277 .. 313
+
+Whole run: cycles=3521, instret=1324, exit=0
+Saved cycle summary and first-iteration evidence.
