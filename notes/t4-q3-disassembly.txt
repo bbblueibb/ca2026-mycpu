@@ -1,0 +1,24 @@
+
+build/t4-q3/sw/mycpu/rv32im_zicsr/cycleloop.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+80000044 <read_loop>:
+80000044:	ff010113          	addi	sp,sp,-16
+80000048:	00812623          	sw	s0,12(sp)
+8000004c:	00800293          	li	t0,8
+80000050:	00000013          	nop
+80000054:	00000013          	nop
+
+80000058 <t4_q3_loop>:
+80000058:	b00025f3          	csrr	a1,mcycle
+
+8000005c <t4_q3_consumer>:
+8000005c:	00158413          	addi	s0,a1,1
+80000060:	fff28293          	addi	t0,t0,-1
+80000064:	00000013          	nop
+80000068:	00000013          	nop
+
+8000006c <t4_q3_branch>:
+8000006c:	fe0296e3          	bnez	t0,80000058 <t4_q3_loop>
