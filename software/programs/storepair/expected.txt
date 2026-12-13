@@ -1,0 +1,1 @@
+storepair: ram=00123456 palette=00123456
