@@ -1,0 +1,34 @@
+make: Entering directory '/home/shawn/ca2026-mycpu/5-soc'
+  RUN     console on PUTC: exit 5, cycles=16477787 instret=7531539
+  PASS    console on PUTC: the session printed the expected text (239 lines)
+  RUN     console on the UART: exit 5, cycles=17164906 instret=7915387
+  PASS    console on the UART: the session printed the expected text (239 lines)
+  PASS    qr-classic: decodes to https://github.com/sysprog21/ca2026-mycpu
+  PASS    qr-logo-text: decodes to sysprog21
+  PASS    qr-classic: equals the golden frame
+  PASS    nyancat-1: equals the golden frame
+  OK      check-shell
+make -C /home/shawn/ca2026-mycpu/tests/act4 run TASK=5 SIM=/home/shawn/ca2026-mycpu/build/t5-forward/Vsim VARIANT=forward
+make[1]: Entering directory '/home/shawn/ca2026-mycpu/tests/act4'
+
+══════ mycpu-t5-forward ══════
+  Running ELFs from: /home/shawn/ca2026-mycpu/build/act4/run/mycpu-t5-forward/elfs
+  Using command: SIM="/home/shawn/ca2026-mycpu/build/t5-forward/Vsim" MAX_CYCLES=50000000 SIM_ARGS="" "/home/shawn/ca2026-mycpu/tests/act4/run_one.sh" <elf_path>
+  Overall summary available at: /home/shawn/ca2026-mycpu/build/act4/run/mycpu-t5-forward/summary.log
+
+  RESULT: All 101 tests passed.
+  suite            expected      ran   passed
+  ExceptionsSm            4        4        4
+  I                      39       39       39
+  InterruptsSm            7        7        7
+  M                       8        8        8
+  Sm                     28       28       28
+  Zicntr                  2        2        2
+  Zicsr                   6        6        6
+  Zifencei                1        1        1
+  Zihpm                   2        2        2
+  Zmmul                   4        4        4
+  PASS: 101 tests in 10 suites
+  summary: /home/shawn/ca2026-mycpu/build/act4/run/mycpu-t5-forward/summary.log
+make[1]: Leaving directory '/home/shawn/ca2026-mycpu/tests/act4'
+make: Leaving directory '/home/shawn/ca2026-mycpu/5-soc'
