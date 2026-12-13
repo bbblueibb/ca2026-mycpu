@@ -1,0 +1,4 @@
+variant,first_cycle,last_cycle,loop_instret,loop_cycles,loop_cpi,other_from_trace_and_source,flush_from_trace_and_source,whole_cycles,whole_instret
+Stall,63,140,48,78,1.625,16,14,932,487
+Forward,49,126,48,78,1.625,16,14,806,487
+EarlyBranch,44,121,48,78,1.625,23,7,748,487
