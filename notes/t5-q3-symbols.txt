@@ -1,0 +1,11 @@
+80000044 t ram_stores
+80000064 T t5_q3_ram_begin
+80000068 T t5_q3_ram_loop
+80000094 T t5_q3_ram_branch
+80000098 T t5_q3_ram_end
+800000a0 t palette_stores
+800000c0 T t5_q3_palette_begin
+800000c4 T t5_q3_palette_loop
+800000f0 T t5_q3_palette_branch
+800000f4 T t5_q3_palette_end
+80001d94 b ram_word
