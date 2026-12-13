@@ -68,3 +68,13 @@ only line-ending and trailing-whitespace normalization.
 - Complete program, reference-model and independent mutant checks.
 - Complete ACT4, shell checks and the benchmark report.
 - Prepare the English T5 HackMD with two exercise walkthroughs.
+
+## Q1 follow-up
+
+Prediction 4e887689784c was pushed before either T5 measurement.
+All predicted HPM counts matched on Stall and Forward, including
+the 1500 fewer hazard cycles on Stall.
+Both complete retire logs passed the T5 golden-model comparison.
+See t5-q1-results.md and t5-q1.csv for the separate measurement
+intervals and results. The original prediction is unchanged.
+Q2, Q3 and the remaining validation work are still pending.

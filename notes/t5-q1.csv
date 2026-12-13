@@ -1,0 +1,3 @@
+variant,benchmark_cycles,benchmark_instret,benchmark_cpi,hpm_cycles,hpm_instret,hpm1,hpm2,hpm3,hpm4,hpm5,hpm6,hpm7,hpm8,run_cycles,run_instret
+Stall,588045,243020,2.420,588099,243041,0,43509,0,118000,87018,43509,96503,28,661666,273354
+Forward,481545,243020,1.982,481599,243041,0,43509,0,11500,87018,43509,96503,28,546127,273310
