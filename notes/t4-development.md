@@ -117,3 +117,16 @@ All three complete retire logs passed the golden-model comparison.
 The waveform extraction parser was corrected to accept signal
 identifiers containing #. See t4-q2-results.md for the evidence.
 Q3 remains to be completed.
+
+## Q3 follow-up
+
+Prediction 2e998760e96b was pushed before running cycleloop.
+All variants matched 48 loop instructions in 78 cycles, CPI 1.625.
+Successive counter reads differed by 10. Each consumer had two
+idle cycles before retirement. Trace gaps and control logic explain
+the Other and flush accounting; these are not direct event reads.
+All three complete traces passed the golden-model comparison.
+See t4-q3-results.md for details.
+
+Q1-Q3 experiments are complete. Final checks with the added
+programs and the English HackMD submission note remain.

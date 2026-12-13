@@ -1,0 +1,26 @@
+Stall: first iteration and next CSR; zero-based cycles
+cycle=63 idle_before=2 pc=80000058 inst=b00025f3 next=8000005c rd=11 val=0000003f mem=-
+cycle=66 idle_before=2 pc=8000005c inst=00158413 next=80000060 rd=8 val=00000040 mem=-
+cycle=67 idle_before=0 pc=80000060 inst=fff28293 next=80000064 rd=5 val=00000007 mem=-
+cycle=68 idle_before=0 pc=80000064 inst=00000013 next=80000068 rd=0 val=00000000 mem=-
+cycle=69 idle_before=0 pc=80000068 inst=00000013 next=8000006c rd=0 val=00000000 mem=-
+cycle=70 idle_before=0 pc=8000006c inst=fe0296e3 next=80000058 rd=0 val=00000000 mem=-
+cycle=73 idle_before=2 pc=80000058 inst=b00025f3 next=8000005c rd=11 val=00000049 mem=-
+
+Forward: first iteration and next CSR; zero-based cycles
+cycle=49 idle_before=2 pc=80000058 inst=b00025f3 next=8000005c rd=11 val=00000031 mem=-
+cycle=52 idle_before=2 pc=8000005c inst=00158413 next=80000060 rd=8 val=00000032 mem=-
+cycle=53 idle_before=0 pc=80000060 inst=fff28293 next=80000064 rd=5 val=00000007 mem=-
+cycle=54 idle_before=0 pc=80000064 inst=00000013 next=80000068 rd=0 val=00000000 mem=-
+cycle=55 idle_before=0 pc=80000068 inst=00000013 next=8000006c rd=0 val=00000000 mem=-
+cycle=56 idle_before=0 pc=8000006c inst=fe0296e3 next=80000058 rd=0 val=00000000 mem=-
+cycle=59 idle_before=2 pc=80000058 inst=b00025f3 next=8000005c rd=11 val=0000003b mem=-
+
+EarlyBranch: first iteration and next CSR; zero-based cycles
+cycle=44 idle_before=2 pc=80000058 inst=b00025f3 next=8000005c rd=11 val=0000002c mem=-
+cycle=47 idle_before=2 pc=8000005c inst=00158413 next=80000060 rd=8 val=0000002d mem=-
+cycle=48 idle_before=0 pc=80000060 inst=fff28293 next=80000064 rd=5 val=00000007 mem=-
+cycle=49 idle_before=0 pc=80000064 inst=00000013 next=80000068 rd=0 val=00000000 mem=-
+cycle=50 idle_before=0 pc=80000068 inst=00000013 next=8000006c rd=0 val=00000000 mem=-
+cycle=51 idle_before=0 pc=8000006c inst=fe0296e3 next=80000058 rd=0 val=00000000 mem=-
+cycle=54 idle_before=2 pc=80000058 inst=b00025f3 next=8000005c rd=11 val=00000036 mem=-

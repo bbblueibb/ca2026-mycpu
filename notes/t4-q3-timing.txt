@@ -1,0 +1,29 @@
+
+Stall:
+mcycle values: [63, 73, 83, 93, 103, 113, 123, 133]
+mcycle differences: [10, 10, 10, 10, 10, 10, 10]
+consumer gaps: [2, 2, 2, 2, 2, 2, 2, 2]
+branch-to-next-CSR gaps: [2, 2, 2, 2, 2, 2, 2]
+loop: first_cycle=63, last_cycle=140
+records=48, cycles=78, CPI=1.625
+trace/source classification: Other=16, flush=14
+
+Forward:
+mcycle values: [49, 59, 69, 79, 89, 99, 109, 119]
+mcycle differences: [10, 10, 10, 10, 10, 10, 10]
+consumer gaps: [2, 2, 2, 2, 2, 2, 2, 2]
+branch-to-next-CSR gaps: [2, 2, 2, 2, 2, 2, 2]
+loop: first_cycle=49, last_cycle=126
+records=48, cycles=78, CPI=1.625
+trace/source classification: Other=16, flush=14
+
+EarlyBranch:
+mcycle values: [44, 54, 64, 74, 84, 94, 104, 114]
+mcycle differences: [10, 10, 10, 10, 10, 10, 10]
+consumer gaps: [2, 2, 2, 2, 2, 2, 2, 2]
+branch-to-next-CSR gaps: [2, 2, 2, 2, 2, 2, 2]
+loop: first_cycle=44, last_cycle=121
+records=48, cycles=78, CPI=1.625
+trace/source classification: Other=23, flush=7
+
+All three loop predictions match.
