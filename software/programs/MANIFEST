@@ -48,3 +48,4 @@ irqdiv privileged T3
 perfown privileged T3
 loadaddr user T4
 cycleloop privileged T4
+storepair vga T5
