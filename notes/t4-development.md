@@ -130,3 +130,14 @@ See t4-q3-results.md for details.
 
 Q1-Q3 experiments are complete. Final checks with the added
 programs and the English HackMD submission note remain.
+
+## Final program checks
+
+After adding loadaddr and cycleloop, all three variants passed
+24 expected-output checks and 18 user-program comparisons
+against rv32emu. The privileged cycleloop program is covered
+by expected-output checks and its separate golden-model comparison.
+
+The final check logs are preserved in t4-validation/.
+Q1-Q3 experiments and validation are complete.
+The English HackMD submission note remains to be prepared.
