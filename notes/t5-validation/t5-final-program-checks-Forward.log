@@ -1,0 +1,80 @@
+make: Entering directory '/home/shawn/ca2026-mycpu/5-soc'
+PASS add (exit 0, 1 lines, cycles=1466 instret=580)
+PASS lw (exit 0, 1 lines, cycles=904 instret=365)
+PASS beq (exit 0, 1 lines, cycles=527 instret=221)
+PASS fibonacci (exit 0, 6 lines, cycles=3987500 instret=2552650)
+PASS quicksort (exit 0, 2 lines, cycles=42871 instret=25616)
+PASS sb (exit 0, 11 lines, cycles=23681 instret=10047)
+PASS strings (exit 0, 9 lines, cycles=21200 instret=8580)
+PASS muldiv (exit 0, 31 lines, cycles=252247 instret=92364)
+PASS jit (exit 42, 1 lines, cycles=1728 instret=802)
+PASS qrcode (exit 0, 132 lines, cycles=5920339 instret=3217141)
+PASS dhrystone (exit 0, 17 lines, cycles=546127 instret=273310)
+PASS duremark (exit 0, 7 lines, cycles=1781611 instret=941354)
+PASS ecall (exit 0, 8 lines, cycles=9498 instret=4752)
+PASS irqtrap (exit 0, 4 lines, cycles=49478 instret=31557)
+PASS hazards (exit 0, 1 lines, cycles=908 instret=511)
+PASS perf (exit 0, 4 lines, cycles=30577 instret=13007)
+PASS quiz-arith (exit 0, 7 lines, cycles=7189507 instret=3778660)
+PASS quiz-sine (exit 0, 5 lines, cycles=9524063 instret=5117330)
+PASS quiz-nn (exit 0, 7 lines, cycles=7520317 instret=4237718)
+PASS quiz-enc (exit 0, 11 lines, cycles=7589769 instret=4426614)
+PASS irqdiv (exit 0, 4 lines, cycles=156658 instret=37560)
+PASS perfown (exit 0, 4 lines, cycles=24519 instret=11088)
+PASS loadaddr (exit 0, 1 lines, cycles=1180 instret=527)
+PASS cycleloop (exit 0, 1 lines, cycles=1076 instret=494)
+check-model (expected): PASS (24 programs, T5, rv32im_zicsr)
+PASS add (exit 0, a0 0, 1 lines, cycles=1466 instret=580)
+PASS lw (exit 0, a0 0, 1 lines, cycles=904 instret=365)
+PASS beq (exit 0, a0 0, 1 lines, cycles=527 instret=221)
+PASS fibonacci (exit 0, a0 0, 6 lines, cycles=3987500 instret=2552650)
+PASS quicksort (exit 0, a0 0, 2 lines, cycles=42871 instret=25616)
+PASS sb (exit 0, a0 0, 11 lines, cycles=23681 instret=10047)
+PASS strings (exit 0, a0 0, 9 lines, cycles=21200 instret=8580)
+PASS muldiv (exit 0, a0 0, 31 lines, cycles=252247 instret=92364)
+PASS jit (exit 42, a0 42, 1 lines, cycles=1728 instret=802)
+PASS qrcode (exit 0, a0 0, 132 lines, cycles=5920339 instret=3217141)
+PASS dhrystone (exit 0, a0 0, 17 lines, cycles=546127 instret=273310)
+PASS duremark (exit 0, a0 0, 7 lines, cycles=1781611 instret=941354)
+PASS hazards (exit 0, a0 0, 1 lines, cycles=908 instret=511)
+PASS quiz-arith (exit 0, a0 0, 7 lines, cycles=7189507 instret=3778660)
+PASS quiz-sine (exit 0, a0 0, 5 lines, cycles=9524063 instret=5117330)
+PASS quiz-nn (exit 0, a0 0, 7 lines, cycles=7520317 instret=4237718)
+PASS quiz-enc (exit 0, a0 0, 11 lines, cycles=7589769 instret=4426614)
+PASS loadaddr (exit 0, a0 0, 1 lines, cycles=1180 instret=527)
+check-model (rv32emu): PASS (18 programs, T5, rv32im_zicsr)
+  RUN      fibonacci (+retire-log)
+  RUN      quicksort (+retire-log)
+  RUN      sb (+retire-log)
+  RUN      strings (+retire-log)
+  RUN      muldiv (+retire-log)
+  RUN      jit (+retire-log)
+  RUN      qrcode (+retire-log)
+  RUN      dhrystone (+retire-log)
+  RUN      duremark (+retire-log)
+  RUN      ecall (+retire-log)
+  RUN      perf (+retire-log)
+  RUN      irqtrap (+retire-log)
+  RUN      vgatest (+retire-log)
+  RUN      quiz-arith (+retire-log)
+  RUN      quiz-sine (+retire-log)
+  RUN      quiz-nn (+retire-log)
+  RUN      quiz-enc (+retire-log)
+[info] PASS fibonacci: 2552650 records in 3987500 cycles (1434850 without a record) agree with the golden model, exit 0
+[info] PASS quicksort: 25616 records in 42871 cycles (17255 without a record) agree with the golden model, exit 0
+[info] PASS sb: 10047 records in 23681 cycles (13634 without a record) agree with the golden model, exit 0
+[info] PASS strings: 8580 records in 21200 cycles (12620 without a record) agree with the golden model, exit 0
+[info] PASS muldiv: 92364 records in 252247 cycles (159883 without a record) agree with the golden model, exit 0
+[info] PASS jit: 802 records in 1728 cycles (926 without a record) agree with the golden model, exit 42
+[info] PASS qrcode: 3217141 records in 5920339 cycles (2703198 without a record) agree with the golden model, exit 0
+[info] PASS dhrystone: 273310 records in 546127 cycles (272817 without a record) agree with the golden model, exit 0
+[info] PASS duremark: 941354 records in 1781611 cycles (840257 without a record) agree with the golden model, exit 0
+[info] PASS ecall: 4760 records in 9498 cycles (4738 without a record) agree with the golden model, exit 0
+[info] PASS perf: 13007 records in 30577 cycles (17570 without a record) agree with the golden model, exit 0
+[info] PASS irqtrap: 31565 records in 49478 cycles (17913 without a record) agree with the golden model, exit 0
+[info] PASS vgatest: 679701 records in 1609895 cycles (930194 without a record) agree with the golden model, exit 0
+[info] PASS quiz-arith: 3778660 records in 7189507 cycles (3410847 without a record) agree with the golden model, exit 0
+[info] PASS quiz-sine: 5117330 records in 9524063 cycles (4406733 without a record) agree with the golden model, exit 0
+[info] PASS quiz-nn: 4237718 records in 7520317 cycles (3282599 without a record) agree with the golden model, exit 0
+[info] PASS quiz-enc: 4426614 records in 7589769 cycles (3163155 without a record) agree with the golden model, exit 0
+make: Leaving directory '/home/shawn/ca2026-mycpu/5-soc'
