@@ -1,0 +1,35 @@
+{
+ "schema": 2,
+ "student": "P76151327",
+ "email": "shawn920430@gmail.com",
+ "head": "b8bd86083772663946b468471f33eb1072c3db88",
+ "base": "f7ccabb4bd5386a3da2f1514e959436de838c693",
+ "upstream": "cac8a96ce4a35c8754f85b6d3858fe428bfb78c3",
+ "files": [
+  "5-soc/src/main/scala/mycpu/soc/Axi4LiteChecker.scala",
+  "5-soc/src/main/scala/mycpu/soc/Axi4LiteMaster.scala",
+  "5-soc/src/main/scala/mycpu/soc/Axi4LiteSlave.scala",
+  "5-soc/src/main/scala/mycpu/soc/Axi4LiteXbar.scala",
+  "5-soc/src/main/scala/mycpu/soc/Vga.scala"
+ ],
+ "change_sha256": "2dc2bef8dbd4d9c97bb18a8fc437222d92eaeee637ce350ced6005eea2eae356",
+ "questions": [
+  {
+   "file": "5-soc/src/main/scala/mycpu/soc/Axi4LiteMaster.scala",
+   "line": 115,
+   "exercise": "5.1",
+   "quote": "  io.axi.w.valid  := live && (start_write || w_wait)",
+   "prompt": "What does this line decide, and in which clock cycle does its value matter? Name a signal that reads it.",
+   "answer": "這行決定本週期的 WVALID。live 是 1，而且剛開始寫入 start_write，或之前的資料還在等待 w_wait 時，就把 WVALID 設成 1，表示寫入資料有效。它在本週期的握手判斷中有用，WVALID 和 WREADY 都是 1，資料才在時脈上升緣被接受。下面 w_wait 的更新邏輯會讀取 io.axi.w.valid；如果 VALID 是 1 但 READY 是 0，就讓下一週期繼續保持有效，直到資料被接受。"
+  },
+  {
+   "file": "5-soc/src/main/scala/mycpu/soc/Vga.scala",
+   "line": 182,
+   "exercise": "5.6",
+   "quote": "      }.otherwise {",
+   "prompt": "Give one input for which this line matters and the value it produces then. Which test or program of the task fails if the line is wrong, and how?",
+   "answer": "例如 tick 是 1、h 是 799、v 是 10，表示目前這一行已掃完，但還沒到影格的最後一行。這時會進入這個 otherwise，執行 v := v + 1.U，所以時脈上升緣後 v 變成 11，h 變成 0，開始掃描下一行。如果把這個分支錯寫成 v := 0.U，每次換行都會回到第 0 行，無法正常產生垂直同步和完整影格。make check-vga 裡的 vgatest 就會失敗，因為無法產生符合預期時序與內容的畫面。"
+  }
+ ],
+ "answered_at": "2026-12-13T17:27:09+0800"
+}
