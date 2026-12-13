@@ -1,0 +1,6 @@
+make: Entering directory '/home/shawn/ca2026-mycpu/5-soc'
+  PREDICT T5.Q2: notes/t5-q2.md at 01fe98dff4, pushed
+/home/shawn/ca2026-mycpu/build/t5-forward-w4/Vsim +elf=/home/shawn/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/dhrystone.elf +max-cycles=500000000 +stamp='id=P76151327 email=shawn920430@gmail.com head=01fe98dff4ff nonce=305f99c459c0 pred=T5.Q2@01fe98dff4' +trace=/home/shawn/ca2026-mycpu/build/logs/t5-q2-w4.fst +trace-start=66690 +max-cycles=66740
+sim: timeout after 66740 cycles, instret=10684
+make: *** [../sim/task.mk:184: sim] Error 124
+make: Leaving directory '/home/shawn/ca2026-mycpu/5-soc'

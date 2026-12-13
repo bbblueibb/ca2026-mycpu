@@ -1,0 +1,32 @@
+make: Entering directory '/home/shawn/ca2026-mycpu/5-soc'
+  PREDICT T5.Q2: notes/t5-q2.md at 01fe98dff4, pushed
+  TOPGEN   soc/runMain mycpu.soc.Emit /home/shawn/ca2026-mycpu/build/t5-forward-w4/gen uartDivider=16 variant=Forward divLatency=34 tickDivisor=1 syncRead=1 ramWait=4 bootRom=/home/shawn/ca2026-mycpu/build/sw/boot/boot.bin
+  PREDICT T5.Q2: notes/t5-q2.md at 01fe98dff4, pushed
+  VERILATE /home/shawn/ca2026-mycpu/build/t5-forward-w4/Vsim
+  CXXWARN  main.cpp elf.cpp obs.cpp uart.cpp vga.cpp phone.cpp
+  PREDICT T5.Q2: notes/t5-q2.md at 01fe98dff4, pushed
+/home/shawn/ca2026-mycpu/build/t5-forward-w4/Vsim +elf=/home/shawn/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/dhrystone.elf +max-cycles=500000000 +stamp='id=P76151327 email=shawn920430@gmail.com head=01fe98dff4ff nonce=e4cd57106995 pred=T5.Q2@01fe98dff4' +retire-log=/home/shawn/ca2026-mycpu/build/logs/t5-q2-w4-retire.log
+perf: hpm cycles=1447250 instret=243041 events=0,43509,0,11500,87018,623176,482515,0
+Dhrystone(1.1-mc), 500 passes
+IntGlob                    5
+BoolGlob                   1
+Char1Glob                  65
+Char2Glob                  66
+Array1Glob[8]              7
+Array2Glob[8][7]           510
+PtrGlb->Discr              0
+PtrGlb->EnumComp           2
+PtrGlb->IntComp            17
+PtrGlb->StringComp         DHRYSTONE PROGRAM, SOME STRING
+PtrGlbNext->Discr          0
+PtrGlbNext->EnumComp       1
+PtrGlbNext->IntComp        18
+PtrGlbNext->StringComp     DHRYSTONE PROGRAM, SOME STRING
+PtrComp same in both       1
+perf: cycles 1447120
+perf: instret 243020
+perf: cycles/loop 2894
+perf: DMIPS/MHz*1000 196
+check: PASS
+cycles=1634767 instret=273398
+make: Leaving directory '/home/shawn/ca2026-mycpu/5-soc'

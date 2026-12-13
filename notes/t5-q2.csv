@@ -1,0 +1,2 @@
+variant,ram_wait,benchmark_cycles,benchmark_instret,benchmark_cpi,hpm_cycles,hpm_instret,hpm1,hpm2,hpm3,hpm4,hpm5,hpm6,hpm7,hpm8,run_cycles,run_instret
+Forward,4,1447120,243020,5.955,1447250,243041,0,43509,0,11500,87018,623176,482515,0,1634767,273398

@@ -1,0 +1,8 @@
+[info] welcome to sbt 1.13.1 (Ubuntu Java 17.0.21.1)
+[info] loading settings for project ca2026-mycpu-build from plugins.sbt...
+[info] loading project definition from /home/shawn/ca2026-mycpu/project
+[info] loading settings for project root from build.sbt...
+[info] set current project to ca2026-mycpu (in build file:/home/shawn/ca2026-mycpu/)
+[info] running (fork) mycpu.soc.RetireLogCheck --tick=1 --stalls --boot=/home/shawn/ca2026-mycpu/build/sw/boot/boot.bin /home/shawn/ca2026-mycpu/build/sw/mycpu/rv32im_zicsr/dhrystone.elf /home/shawn/ca2026-mycpu/build/logs/t5-q2-w4-retire.log
+[info] PASS dhrystone: 273398 records in 1634767 cycles (1361369 without a record) agree with the golden model, exit 0
+[success] Total time: 3 s, completed Dec 13, 2026, 6:17:17 PM
