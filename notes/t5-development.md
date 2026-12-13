@@ -1,0 +1,70 @@
+# T5 development and initial validation
+
+## Configuration
+
+- Implementation: AXI4-Lite SoC using the T4 pipeline.
+- Whole-model lint: Stall, Forward and EarlyBranch.
+- VGA and QR checks: Forward, rv32im_zicsr.
+- Generated models: DIV_LATENCY=34, TICK_DIVISOR=1,
+  SYNC_READ=1, RAM_WAIT=0, UART_DIVIDER=16, no mutant.
+- Scala tests use the configurations declared by their suites.
+- Q1-Q3 predictions and assigned experiments have not started.
+
+## Implementation
+
+Completed the eleven blanks of exercises 5.1-5.4 and 5.6-5.8:
+- Independent AR, AW and W handshakes in the master.
+- Read and write routing, unmapped-address responses and arbitration.
+- Stable synchronous-memory read data during waits and back pressure.
+- VGA scan timing, pixel addressing and output alignment.
+- Buffer swaps at vertical blanking, preserving a simultaneous request.
+
+## Exercise 5.5: checker correction
+
+The initial checker suite passed three tests and failed three.
+Unexpected failures reported BVALID before both AW and W transfers.
+
+The data counter incorrectly decremented on BVALID alone.
+A valid response can remain pending while BREADY is low.
+It must decrement only when BVALID and BREADY complete a transfer.
+
+Changed the decrement condition to b_fire, retaining the nonzero
+guard. No test or assertion was removed or weakened.
+
+The checker suite then passed all six tests. The original failed
+run and the successful rerun are both preserved.
+
+## Validation
+
+- Initial compilation passed.
+- Checker: 6 tests passed.
+- Seven bus unit suites: 73 tests passed.
+- Five system suites: 32 tests passed.
+- Total: 111 tests passed across all 13 public suites.
+- No failed, canceled, ignored or pending tests in the passing runs.
+- Whole-model Verilator lint: no warnings on all three variants.
+- Forward VGA: vgatest and nyancat equal their golden frames.
+- VGA_SHIFT=1: both frames differ, as required.
+- Forward QR: all six styles decode to the repository URL and
+  equal their golden frames.
+- QR_MUTANT=1: all six styles fail to decode, as required.
+
+## Missing host tool during QR validation
+
+The first combined VGA/QR run passed VGA checks, then stopped
+because uv was unavailable, with decoder exit code 127.
+This was a host-tool failure before QR decoding completed.
+
+After making uv available, check-qr passed all normal and negative
+cases. No Scala source or test script was changed for this issue.
+
+Original logs remain in build/logs. Copies in t5-validation have
+only line-ending and trailing-whitespace normalization.
+
+## Remaining work
+
+- Capture and explain the checker correction in waveform evidence.
+- Commit and push each Q1-Q3 prediction before its measured run.
+- Complete program, reference-model and independent mutant checks.
+- Complete ACT4, shell checks and the benchmark report.
+- Prepare the English T5 HackMD with two exercise walkthroughs.

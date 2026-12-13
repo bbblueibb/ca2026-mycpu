@@ -1,0 +1,6 @@
+make: Entering directory '/home/shawn/ca2026-mycpu/software'
+/home/shawn/riscv/toolchain/bin/riscv-none-elf-gcc -march=rv32i_zicsr -mabi=ilp32 -nostdlib -static -T ../5-soc/boot/boot.ld  \
+    -Wl,--no-warn-rwx-segments -o ../build/sw/boot/boot.elf ../5-soc/boot/boot.S
+/home/shawn/riscv/toolchain/bin/riscv-none-elf-objcopy -O binary -j .text ../build/sw/boot/boot.elf ../build/sw/boot/boot.bin
+/home/shawn/riscv/toolchain/bin/riscv-none-elf-objdump -d ../build/sw/boot/boot.elf > ../build/sw/boot/boot.dis
+make: Leaving directory '/home/shawn/ca2026-mycpu/software'

@@ -1,0 +1,118 @@
+[info] welcome to sbt 1.13.1 (Ubuntu Java 17.0.21.1)
+[info] loading settings for project ca2026-mycpu-build from plugins.sbt...
+[info] loading project definition from /home/shawn/ca2026-mycpu/project
+[info] loading settings for project root from build.sbt...
+[info] set current project to ca2026-mycpu (in build file:/home/shawn/ca2026-mycpu/)
+[info] BusProbeSpec:
+[info] The bus probes of T5
+[info] SocSpec:
+[info] The SoC with the Stall pipeline
+[info] - should show the AW, W and B transfers of stores and the AR and R transfers of loads
+[info]   + RAM store: AW 34 W 34 B 35 record 35; load: AR 36 R 37 record 37; no device, store: AW 41 W 41 B 42 record 42; load: AR 75 R 76 record 76
+[info] - should show the same with wait states on the RAM, B and R as late as the wait states make them
+[info]   + RAM store: AW 52 W 52 B 55 record 55; load: AR 56 R 59 record 59; no device, store: AW 67 W 67 B 68 record 68; load: AR 118 R 119 record 119
+[info] BootSpec:
+[info] The boot ROM
+[info] - should be the assembled boot.S, built into the SoC
+[info] - should install its trap vector, set a0 and a1, and jump to the program at 0x8000_0000
+[info]   + 7 records in the boot ROM; mtvec = 0x0000101c
+[info] - should end the run with exit code 63 when the program traps before it installs its own mtvec
+[info] - should refuse a write (store access fault) and serve loads
+[info] RiscvTestsSpec:
+[info] The SoC with the Stall pipeline
+[info] - should pass every rv32ui, rv32um, t3mi and t5bus test
+[info]   + rv32ui: 40 of 40 passed
+[info]   + rv32um: 8 of 8 passed
+[info]   + t3mi: 9 of 9 passed
+[info]   + t5bus: 4 of 4 passed
+[info] The SoC with the Forward pipeline
+[info] - should pass every rv32ui, rv32um, t3mi and t5bus test
+[info]   + rv32ui: 40 of 40 passed
+[info]   + rv32um: 8 of 8 passed
+[info]   + t3mi: 9 of 9 passed
+[info]   + t5bus: 4 of 4 passed
+[info] The SoC with the EarlyBranch pipeline
+[info] - should pass every rv32ui, rv32um, t3mi and t5bus test
+[info]   + rv32ui: 40 of 40 passed
+[info]   + rv32um: 8 of 8 passed
+[info]   + t3mi: 9 of 9 passed
+[info]   + t5bus: 4 of 4 passed
+[info] PhoneSpec:
+[info] Phone
+[info] - should have the registers that phone.h gives to programs
+[info] - should have the register map that software/runtime/include/phone.h gives to programs
+[info] - should read and write the framebuffer by bytes, halfwords and words
+[info] - should fill rectangles as a model of them does, clipped to the display, at odd and even edges
+[info] - should queue fills, report busy, free slots, fill events and overflow, and draw them in order
+[info] - should never lose a CPU store while a fill runs
+[info] - should scan out the picture, the border around it and black outside the active area
+[info] - should run the short C programs from the boot ROM as the golden model does
+[info]   + jit (rv32im_zicsr): 802 records in 1984 cycles
+[info]   + quicksort (rv32im_zicsr): 25616 records in 53684 cycles
+[info]   + sb (rv32im_zicsr): 10047 records in 27203 cycles
+[info]   + strings (rv32im_zicsr): 8580 records in 25057 cycles
+[info]   + ecall (rv32im_zicsr): 4760 records in 11188 cycles
+[info]   + irqtrap (rv32im_zicsr): 31565 records in 68923 cycles
+[info]   + quicksort (rv32i_zicsr): 31247 records in 64098 cycles
+[info] - should count frames and raise the vblank event where the VGA's scan enters line 480
+[info] - should keep a new vblank event that arrives in the cycle in which software clears the old one
+[info] - should queue input events in order, with a status, a flush, an overflow and an interrupt
+[info] - should run the random programs of VER-05: 20 programs from the boot ROM, as the golden model does
+[info]   + seeds 0 to 19
+[info] The SoC with the Forward pipeline
+[info] - should run the short C programs from the boot ROM as the golden model does
+[info]   + jit (rv32im_zicsr): 802 records in 1728 cycles
+[info]   + quicksort (rv32im_zicsr): 25616 records in 42871 cycles
+[info]   + sb (rv32im_zicsr): 10047 records in 23681 cycles
+[info]   + strings (rv32im_zicsr): 8580 records in 21200 cycles
+[info]   + ecall (rv32im_zicsr): 4760 records in 9498 cycles
+[info]   + irqtrap (rv32im_zicsr): 31565 records in 49478 cycles
+[info]   + quicksort (rv32i_zicsr): 31247 records in 52333 cycles
+[info] - should run the random programs of VER-05: 20 programs from the boot ROM, as the golden model does
+[info]   + seeds 0 to 19
+[info] The SoC with the EarlyBranch pipeline
+[info] - should run the short C programs from the boot ROM as the golden model does
+[info]   + jit (rv32im_zicsr): 802 records in 1541 cycles
+[info]   + quicksort (rv32im_zicsr): 25616 records in 40020 cycles
+[info]   + sb (rv32im_zicsr): 10047 records in 21940 cycles
+[info]   + strings (rv32im_zicsr): 8580 records in 19695 cycles
+[info]   + ecall (rv32im_zicsr): 4760 records in 8879 cycles
+[info]   + irqtrap (rv32im_zicsr): 31565 records in 45578 cycles
+[info]   + quicksort (rv32i_zicsr): 31247 records in 48059 cycles
+[info] - should run the random programs of VER-05: 20 programs from the boot ROM, as the golden model does
+[info]   + seeds 0 to 19
+[info] The SoC
+[info] - should run them with the RAM read combinationally and Fixed(0)
+[info]   + quicksort (rv32im_zicsr): 25616 records in 42871 cycles
+[info]   + sb (rv32im_zicsr): 10047 records in 23681 cycles
+[info]   + strings (rv32im_zicsr): 8580 records in 21200 cycles
+[info]   + ecall (rv32im_zicsr): 4760 records in 9498 cycles
+[info]   + irqtrap (rv32im_zicsr): 31565 records in 49478 cycles
+[info]   + 146728 cycles in all
+[info] The SoC
+[info] - should run them with the RAM read synchronously and Fixed(2)
+[info]   + quicksort (rv32im_zicsr): 25616 records in 90405 cycles
+[info]   + sb (rv32im_zicsr): 10047 records in 40947 cycles
+[info]   + strings (rv32im_zicsr): 8580 records in 35934 cycles
+[info]   + ecall (rv32im_zicsr): 4760 records in 17616 cycles
+[info]   + irqtrap (rv32im_zicsr): 31565 records in 111118 cycles
+[info]   + 296020 cycles in all
+[info] The SoC
+[info] - should run them with the RAM read combinationally and Random(3)
+[info]   + quicksort (rv32im_zicsr): 25616 records in 73668 cycles
+[info]   + sb (rv32im_zicsr): 10047 records in 35953 cycles
+[info]   + strings (rv32im_zicsr): 8580 records in 31394 cycles
+[info]   + ecall (rv32im_zicsr): 4760 records in 15175 cycles
+[info]   + irqtrap (rv32im_zicsr): 31565 records in 89462 cycles
+[info]   + 245652 cycles in all
+[info] - should fetch straight-line code at one word per cycle
+[info]   + 128 instructions retire in 128 cycles
+[info] - should have a protocol checker on every master interface and every slave port (T5-02)
+[info] - should answer an unmapped address with a load access fault
+[info] - should not, with the no-decerr mutant of the crossbar, which the comparison catches
+[info] Run completed in 13 minutes, 52 seconds.
+[info] Total number of tests run: 32
+[info] Suites: completed 5, aborted 0
+[info] Tests: succeeded 32, failed 0, canceled 0, ignored 0, pending 0
+[info] All tests passed.
+[success] Total time: 834 s (0:13:54.0), completed Dec 13, 2026, 4:53:10 PM

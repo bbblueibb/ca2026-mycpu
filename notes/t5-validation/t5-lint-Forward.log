@@ -1,0 +1,5 @@
+make: Entering directory '/home/shawn/ca2026-mycpu/5-soc'
+  TOPGEN   soc/runMain mycpu.soc.Emit /home/shawn/ca2026-mycpu/build/t5-forward/gen uartDivider=16 variant=Forward divLatency=34 tickDivisor=1 syncRead=1 ramWait=0 bootRom=/home/shawn/ca2026-mycpu/build/sw/boot/boot.bin
+  LINT     /home/shawn/ca2026-mycpu/build/t5-forward/gen/SimTop.sv
+  LINT     /home/shawn/ca2026-mycpu/build/t5-forward/gen/SimTop.sv: no warnings
+make: Leaving directory '/home/shawn/ca2026-mycpu/5-soc'
