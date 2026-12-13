@@ -1,0 +1,22 @@
+
+Stall: build/logs/t5-q1-t4-Stall-retire.log
+hpm_cycles: 449587
+hpm_instret: 243041
+ram_reads: 58000
+ram_writes: 38503
+ram_accesses: 96503
+taken_branches: 27999
+jumps: 15510
+redirects: 43509
+
+Forward: build/logs/t5-q1-t4-Forward-retire.log
+hpm_cycles: 341587
+hpm_instret: 243041
+ram_reads: 58000
+ram_writes: 38503
+ram_accesses: 96503
+taken_branches: 27999
+jumps: 15510
+redirects: 43509
+
+Saved: notes/t5-q1-t4-counts.csv

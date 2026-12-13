@@ -1,0 +1,3 @@
+variant,hpm_cycles,hpm_instret,ram_reads,ram_writes,ram_accesses,taken_branches,jumps,redirects
+Stall,449587,243041,58000,38503,96503,27999,15510,43509
+Forward,341587,243041,58000,38503,96503,27999,15510,43509
