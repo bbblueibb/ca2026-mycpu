@@ -110,3 +110,15 @@ The original prediction remains unchanged.
 
 Q1-Q3 experiments are complete. The remaining whole-system
 checks and the final English HackMD note are still pending.
+
+## Final program and fault checks
+
+The Forward model passed 24 expected-output checks,
+18 rv32emu comparisons and 17 complete-program comparisons
+against the SoC golden model.
+
+Independent make test-riscv-tests invocations detected all
+five listed mutants: no-decerr, ram-wstrb-reversed, vga-no-id,
+uart-no-hold and sra. Each returned a nonzero make exit and
+reported failed tests. Full logs and the status table are
+preserved in t5-validation/.

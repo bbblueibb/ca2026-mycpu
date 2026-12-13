@@ -1,0 +1,6 @@
+mutant,make_exit,failed_tests,detected
+no-decerr,2,yes,yes
+ram-wstrb-reversed,2,yes,yes
+vga-no-id,2,yes,yes
+uart-no-hold,2,yes,yes
+sra,2,yes,yes
