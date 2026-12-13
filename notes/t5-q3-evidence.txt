@@ -1,0 +1,29 @@
+RAM: first iteration, zero-based cycles
+cycle=83 idle_before=0 pc=80000064 inst=00000013 next=80000068 mem=-
+cycle=85 idle_before=1 pc=80000068 inst=0063a023 next=8000006c mem=w:80001d94:4:00123456
+cycle=87 idle_before=1 pc=8000006c inst=0063a023 next=80000070 mem=w:80001d94:4:00123456
+cycle=89 idle_before=1 pc=80000070 inst=0063a023 next=80000074 mem=w:80001d94:4:00123456
+cycle=91 idle_before=1 pc=80000074 inst=0063a023 next=80000078 mem=w:80001d94:4:00123456
+cycle=93 idle_before=1 pc=80000078 inst=0063a023 next=8000007c mem=w:80001d94:4:00123456
+cycle=95 idle_before=1 pc=8000007c inst=0063a023 next=80000080 mem=w:80001d94:4:00123456
+cycle=97 idle_before=1 pc=80000080 inst=0063a023 next=80000084 mem=w:80001d94:4:00123456
+cycle=99 idle_before=1 pc=80000084 inst=0063a023 next=80000088 mem=w:80001d94:4:00123456
+cycle=100 idle_before=0 pc=80000088 inst=fff28293 next=8000008c mem=-
+cycle=101 idle_before=0 pc=8000008c inst=00000013 next=80000090 mem=-
+cycle=102 idle_before=0 pc=80000090 inst=00000013 next=80000094 mem=-
+cycle=103 idle_before=0 pc=80000094 inst=fc029ae3 next=80000068 mem=-
+
+Palette: first iteration, zero-based cycles
+cycle=282 idle_before=0 pc=800000c0 inst=00000013 next=800000c4 mem=-
+cycle=285 idle_before=2 pc=800000c4 inst=0063a023 next=800000c8 mem=w:2000007c:4:00123456
+cycle=288 idle_before=2 pc=800000c8 inst=0063a023 next=800000cc mem=w:2000007c:4:00123456
+cycle=291 idle_before=2 pc=800000cc inst=0063a023 next=800000d0 mem=w:2000007c:4:00123456
+cycle=294 idle_before=2 pc=800000d0 inst=0063a023 next=800000d4 mem=w:2000007c:4:00123456
+cycle=297 idle_before=2 pc=800000d4 inst=0063a023 next=800000d8 mem=w:2000007c:4:00123456
+cycle=300 idle_before=2 pc=800000d8 inst=0063a023 next=800000dc mem=w:2000007c:4:00123456
+cycle=303 idle_before=2 pc=800000dc inst=0063a023 next=800000e0 mem=w:2000007c:4:00123456
+cycle=306 idle_before=2 pc=800000e0 inst=0063a023 next=800000e4 mem=w:2000007c:4:00123456
+cycle=307 idle_before=0 pc=800000e4 inst=fff28293 next=800000e8 mem=-
+cycle=308 idle_before=0 pc=800000e8 inst=00000013 next=800000ec mem=-
+cycle=309 idle_before=0 pc=800000ec inst=00000013 next=800000f0 mem=-
+cycle=310 idle_before=0 pc=800000f0 inst=fc029ae3 next=800000c4 mem=-

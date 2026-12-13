@@ -1,0 +1,5 @@
+make: Entering directory '/home/shawn/ca2026-mycpu/5-soc'
+/home/shawn/ca2026-mycpu/build/t5-forward/Vsim +elf=/home/shawn/ca2026-mycpu/build/t5-q3/sw/mycpu/rv32im_zicsr/storepair.elf +max-cycles=500000000 +stamp='id=P76151327 email=shawn920430@gmail.com head=8c343f27be0e nonce=a32c6d10083a' +retire-log=/home/shawn/ca2026-mycpu/build/logs/t5-q3-retire.log +trace=/home/shawn/ca2026-mycpu/build/logs/t5-q3.fst
+storepair: ram=00123456 palette=00123456
+cycles=3521 instret=1324
+make: Leaving directory '/home/shawn/ca2026-mycpu/5-soc'
