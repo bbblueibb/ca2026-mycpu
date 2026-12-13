@@ -122,3 +122,30 @@ five listed mutants: no-decerr, ram-wstrb-reversed, vga-no-id,
 uart-no-hold and sra. Each returned a nonzero make exit and
 reported failed tests. Full logs and the status table are
 preserved in t5-validation/.
+
+## Final shell, architecture and benchmark checks
+
+The shell passed with both consoles, 239 expected lines each.
+Its QR pictures decoded correctly and the checked frames
+matched the golden images.
+
+The Forward ACT4 run passed all 101 tests in 10 suites.
+Its summary is preserved as t5-validation/t5-act4-forward.txt.
+
+The complete benchmark report contains 60 unique rows:
+three variants, two instruction-set builds and ten workloads.
+Every row exits with code 0 and satisfies the lost-cycle
+partition. The report is preserved as t5-bench.csv.
+
+The first benchmark command incorrectly set BENCH_OUT on
+the multi-configuration bench target. All six runs completed,
+but wrote the same output path, so the final merge failed.
+Removing the command-line override restored the separate
+part files and the complete report. No Makefile or hardware
+source was changed. Both attempt logs are preserved.
+
+Program checks and all five independent mutant logs are
+also preserved in t5-validation/.
+
+Q1-Q3 experiments and the required validation runs are complete.
+The final English HackMD note remains to be prepared.
