@@ -1,0 +1,16 @@
+--- a/scripts/grade.sh
++++ b/scripts/grade.sh
+@@ -54,0 +55,7 @@
++# Local diagnostic: include the two bug-only exercise files.
++files="$files
++1-single-cycle/src/main/scala/mycpu/singlecycle/DataBus.scala
++5-soc/src/main/scala/mycpu/soc/Axi4LiteChecker.scala"
++
++echo "== local diagnostic: include bug-only exercise files and STUDENT_ID"
++
+@@ -77,0 +85,5 @@
++# Local diagnostic: preserve the submission's student identity.
++[ -f "$sub/STUDENT_ID" ] || throw "The submission has no STUDENT_ID."
++[ -L "$sub/STUDENT_ID" ] && throw "STUDENT_ID is a symbolic link."
++cp "$sub/STUDENT_ID" "$work/STUDENT_ID"
++

@@ -1,0 +1,36 @@
+{
+  "student": "P76151327",
+  "scored": true,
+  "score": 48,
+  "possible": 48,
+  "checks": [
+    {
+      "name": "task1",
+      "ok": true,
+      "points": 12,
+      "seconds": 455.7,
+      "detail": "[info]   + seeds 0 to 499 \n[info] Run completed in 6 minutes, 2 seconds.\n[info] Total number of tests run: 60\n[info] Suites: completed 14, aborted 0\n[info] Tests: succeeded 60, failed 0, canceled 0, ignored 0, pending 0\n[info] All tests passed.\n[success] Total time: 382 s (0:06:22.0), completed Dec 14, 2026, 2:00:44 PM\nmake: Leaving directory '/tmp/grade.CKGrAU/1-single-cycle'"
+    },
+    {
+      "name": "task2",
+      "ok": true,
+      "points": 12,
+      "seconds": 484.3,
+      "detail": "[info]   + seeds 0 to 499: 140737 instructions, 207769 cycles for the divider \n[info] Run completed in 7 minutes, 42 seconds.\n[info] Total number of tests run: 70\n[info] Suites: completed 14, aborted 0\n[info] Tests: succeeded 70, failed 0, canceled 0, ignored 0, pending 0\n[info] All tests passed.\n[success] Total time: 475 s (0:07:55.0), completed Dec 14, 2026, 2:08:49 PM\nmake: Leaving directory '/tmp/grade.CKGrAU/2-rv32im'"
+    },
+    {
+      "name": "task4",
+      "ok": true,
+      "points": 12,
+      "seconds": 1180.4,
+      "detail": "[info]   + seeds 0 to 499: 160307 records in 448620 cycles, 10908 CSR writes, 8199 divisions \n[info] Run completed in 19 minutes, 7 seconds.\n[info] Total number of tests run: 44\n[info] Suites: completed 10, aborted 0\n[info] Tests: succeeded 44, failed 0, canceled 0, ignored 0, pending 0\n[info] All tests passed.\n[success] Total time: 1165 s (0:19:25.0), completed Dec 14, 2026, 2:28:29 PM\nmake: Leaving directory '/tmp/grade.CKGrAU/4-pipeline'"
+    },
+    {
+      "name": "task5",
+      "ok": true,
+      "points": 12,
+      "seconds": 904.3,
+      "detail": "[info] - should not, with the no-decerr mutant of the crossbar, which the comparison catches\n[info] Run completed in 14 minutes, 43 seconds.\n[info] Total number of tests run: 116\n[info] Suites: completed 14, aborted 0\n[info] Tests: succeeded 116, failed 0, canceled 0, ignored 0, pending 0\n[info] All tests passed.\n[success] Total time: 900 s (0:15:00.0), completed Dec 14, 2026, 2:43:33 PM\nmake: Leaving directory '/tmp/grade.CKGrAU/5-soc'"
+    }
+  ]
+}
