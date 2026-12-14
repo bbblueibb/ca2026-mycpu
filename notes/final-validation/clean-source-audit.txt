@@ -1,0 +1,84 @@
+Upstream harness: cac8a96ce4a35c8754f85b6d3858fe428bfb78c3
+Submission: 2864daa4bb979f55d2c34199b83a05cd4f14f583
+
+=== Changed main files ===
+INCLUDED: 1-single-cycle/src/main/scala/mycpu/singlecycle/CPU.scala
+OMITTED: 1-single-cycle/src/main/scala/mycpu/singlecycle/DataBus.scala
+INCLUDED: 1-single-cycle/src/main/scala/mycpu/singlecycle/Execute.scala
+INCLUDED: 1-single-cycle/src/main/scala/mycpu/singlecycle/InstructionDecode.scala
+INCLUDED: 1-single-cycle/src/main/scala/mycpu/singlecycle/InstructionFetch.scala
+INCLUDED: 1-single-cycle/src/main/scala/mycpu/singlecycle/MemoryAccess.scala
+INCLUDED: 1-single-cycle/src/main/scala/mycpu/singlecycle/WriteBack.scala
+INCLUDED: 2-rv32im/src/main/scala/mycpu/rv32im/Decode.scala
+INCLUDED: 2-rv32im/src/main/scala/mycpu/rv32im/Divider.scala
+INCLUDED: 2-rv32im/src/main/scala/mycpu/rv32im/Execute.scala
+INCLUDED: 2-rv32im/src/main/scala/mycpu/rv32im/Multiplier.scala
+INCLUDED: 3-csr-trap/src/main/scala/mycpu/csrtrap/CPU.scala
+INCLUDED: 3-csr-trap/src/main/scala/mycpu/csrtrap/Clint.scala
+INCLUDED: 3-csr-trap/src/main/scala/mycpu/csrtrap/CsrFile.scala
+INCLUDED: 4-pipeline/src/main/scala/mycpu/pipeline/CPU.scala
+INCLUDED: 4-pipeline/src/main/scala/mycpu/pipeline/Fetch.scala
+INCLUDED: 4-pipeline/src/main/scala/mycpu/pipeline/Hazard.scala
+INCLUDED: 4-pipeline/src/main/scala/mycpu/pipeline/Stage.scala
+OMITTED: 5-soc/src/main/scala/mycpu/soc/Axi4LiteChecker.scala
+INCLUDED: 5-soc/src/main/scala/mycpu/soc/Axi4LiteMaster.scala
+INCLUDED: 5-soc/src/main/scala/mycpu/soc/Axi4LiteSlave.scala
+INCLUDED: 5-soc/src/main/scala/mycpu/soc/Axi4LiteXbar.scala
+OMITTED: 5-soc/src/main/scala/mycpu/soc/Phone.scala
+INCLUDED: 5-soc/src/main/scala/mycpu/soc/Vga.scala
+
+=== Differences in omitted main files ===
+--- upstream/1-single-cycle/src/main/scala/mycpu/singlecycle/DataBus.scala
++++ submission/1-single-cycle/src/main/scala/mycpu/singlecycle/DataBus.scala
+@@ -43,7 +43,7 @@
+   }
+   when(select.reduce(_ || _)) {
+     io.core.req.ready  := Mux1H(select, io.devices.map(_.req.ready))
+-    io.core.resp.valid := io.core.req.valid
++    io.core.resp.valid := Mux1H(select, io.devices.map(_.resp.valid))
+     io.core.resp.bits  := Mux1H(select, io.devices.map(_.resp.bits))
+   }.otherwise {
+     io.core.req.ready       := true.B
+--- upstream/5-soc/src/main/scala/mycpu/soc/Axi4LiteChecker.scala
++++ submission/5-soc/src/main/scala/mycpu/soc/Axi4LiteChecker.scala
+@@ -84,7 +84,7 @@
+   val b_fire         = io.axi.b.fire
+   val reads_next     = reads + io.axi.ar.fire - r_counted
+   val addresses_next = addresses + io.axi.aw.fire - (b_fire && addresses =/= 0.U)
+-  val datas_next = datas + io.axi.w.fire - (io.axi.b.valid && datas =/= 0.U)
++  val datas_next = datas + io.axi.w.fire - (b_fire && datas =/= 0.U)
+   reads     := reads_next
+   addresses := addresses_next
+   datas     := datas_next
+--- upstream/5-soc/src/main/scala/mycpu/soc/Phone.scala
++++ submission/5-soc/src/main/scala/mycpu/soc/Phone.scala
+@@ -122,10 +122,9 @@
+   val read   = req.valid && req.bits.wstrb === 0.U
+   val reg    = req.bits.addr(7, 2)
+   val full   = count === InputDepth.U
+-  val ready  = count =/= 0.U
+   val flush  = write && reg === In.Status.U && req.bits.wdata(InFlush)
+   val inject = write && reg === In.Data.U
+-  val pop    = read && reg === In.Data.U && ready
++  val pop    = read && reg === In.Data.U && count =/= 0.U
+
+   io.event.ready := !full && !inject && !flush
+   val push      = !flush && Mux(inject, !full, io.event.valid && io.event.ready)
+@@ -151,12 +150,12 @@
+   io.port.resp.bits.error := false.B
+   io.port.resp.bits.rdata := MuxLookup(reg, 0.U)(
+     Seq(
+-      In.Data.U   -> Mux(ready, queue(rd), 0.U),
+-      In.Status.U -> (count ## 0.U(6.W) ## overflow ## ready).pad(32),
++      In.Data.U   -> Mux(count =/= 0.U, queue(rd), 0.U),
++      In.Status.U -> (count ## 0.U(6.W) ## overflow ## (count =/= 0.U)).pad(32),
+       In.IrqEn.U  -> irq_en
+     )
+   )
+-  io.irq := irq_en && ready
++  io.irq := irq_en && count =/= 0.U
+ }
+
+ /** The phone of the SoC, a second display beside [[Vga]]: a 240 x 320 RGB565 framebuffer that the
+
+=== Changed or added test files ===

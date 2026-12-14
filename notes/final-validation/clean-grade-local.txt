@@ -1,0 +1,25 @@
+== local diagnostic: include bug-only exercise files and STUDENT_ID
+== history of the submission
+Commit history: 82 commit(s) continue the hash chain.
+== harness from /home/shawn/ca2026-mycpu-final-check
+== exercises from /home/shawn/ca2026-mycpu
+Student: P76151327
+== task1
+   pass
+== task2
+   pass
+== task4
+   pass
+== task5
+   pass
+
+Student: P76151327
+
+| Check | Points | Result | Seconds |
+|---|---|---|---|
+| task1 | 12/12 | pass | 456 |
+| task2 | 12/12 | pass | 484 |
+| task4 | 12/12 | pass | 1180 |
+| task5 | 12/12 | pass | 904 |
+
+Score: 48/48

@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuite hostname="DESKTOP-PD66C2D" name="mycpu.rv32im.StallSpec" tests="5" errors="0" failures="1" skipped="0" time="21.017" timestamp="2026-12-14T02:46:54">
+          <properties>
+      <property name="java.specification.version" value="17"/><property name="sun.jnu.encoding" value="UTF-8"/><property name="sun.arch.data.model" value="64"/><property name="java.vendor.url" value="https://ubuntu.com/"/><property name="mycpu.build" value="/tmp/grade.4XhuWh/build"/><property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/><property name="sun.java.command" value="/home/shawn/.local/opt/sbt/bin/sbt-launch.jar rv32im/test"/><property name="jdk.debug" value="release"/><property name="java.specification.vendor" value="Oracle Corporation"/><property name="java.version.date" value="2026-11-17"/><property name="java.home" value="/usr/lib/jvm/java-17-openjdk-amd64"/><property name="file.separator" value="/"/><property name="java.vm.compressedOopsMode" value="32-bit"/><property name="line.separator" value="
+"/><property name="java.vm.specification.vendor" value="Oracle Corporation"/><property name="java.specification.name" value="Java Platform API Specification"/><property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/><property name="java.runtime.version" value="17.0.21.1+2-1-24.04.1-Ubuntu"/><property name="user.name" value="shawn"/><property name="log4j.ignoreTCL" value="true"/><property name="file.encoding" value="UTF-8"/><property name="jnidispatch.path" value="/home/shawn/.cache/JNA/temp/jna9827589010008829879.tmp"/><property name="jna.loaded" value="true"/><property name="java.io.tmpdir" value="/tmp"/><property name="java.version" value="17.0.21.1"/><property name="java.vm.specification.name" value="Java Virtual Machine Specification"/><property name="native.encoding" value="UTF-8"/><property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/><property name="java.vendor" value="Ubuntu"/><property name="java.specification.maintenance.version" value="1"/><property name="scala.ext.dirs" value="/home/shawn/.sbt/1.0/java9-rt-ext-ubuntu_17_0_21_1"/><property name="sun.io.unicode.encoding" value="UnicodeLittle"/><property name="java.class.path" value="/home/shawn/.local/opt/sbt/bin/sbt-launch.jar"/><property name="java.vm.vendor" value="Ubuntu"/><property name="jline.shutdownhook" value="false"/><property name="user.timezone" value="Asia/Taipei"/><property name="java.vm.specification.version" value="17"/><property name="os.name" value="Linux"/><property name="sun.java.launcher" value="SUN_STANDARD"/><property name="sun.cpu.endian" value="little"/><property name="user.home" value="/home/shawn"/><property name="user.language" value="en"/><property name="sbt.script" value="/home/shawn/.local/bin/sbt"/><property name="sbt.ipcsocket.tmpdir" value="/run/user/1000/.sbtede6e93a/ipcsocket"/><property name="swoval.tmpdir" value="/run/user/1000/.sbtede6e93a/swoval"/><property name="jline.esc.timeout" value="0"/><property name="path.separator" value=":"/><property name="os.version" value="6.18.58.1-microsoft-standard-WSL2"/><property name="jna.nosys" value="true"/><property name="java.runtime.name" value="OpenJDK Runtime Environment"/><property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/><property name="jna.platform.library.path" value="/usr/lib/x86_64-linux-gnu:/lib/x86_64-linux-gnu:/usr/lib64:/lib64:/usr/lib:/lib:/usr/lib/wsl/lib:/usr/lib/x86_64-linux-gnu/libfakeroot"/><property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-17"/><property name="user.dir" value="/tmp/grade.4XhuWh"/><property name="os.arch" value="amd64"/><property name="java.vm.info" value="mixed mode, sharing"/><property name="java.vm.version" value="17.0.21.1+2-1-24.04.1-Ubuntu"/><property name="java.class.version" value="61.0"/>
+    </properties>
+          <testcase classname="mycpu.rv32im.StallSpec" name="The T2 system (DIV_LATENCY = 34) should retire each division exactly 34 cycles after it was issued, or 1 for the special cases" time="5.079">
+
+                    </testcase><testcase classname="mycpu.rv32im.StallSpec" name="The T2 system (DIV_LATENCY = 34) should show the devices nothing while it waits, and each store once" time="3.684">
+
+                    </testcase><testcase classname="mycpu.rv32im.StallSpec" name="The T2 system (DIV_LATENCY = 66) should retire each division exactly 66 cycles after it was issued, or 1 for the special cases" time="4.101">
+
+                    </testcase><testcase classname="mycpu.rv32im.StallSpec" name="The T2 system (DIV_LATENCY = 66) should show the devices nothing while it waits, and each store once" time="3.925">
+
+                    </testcase><testcase classname="mycpu.rv32im.StallSpec" name="The T2 system should wait for the UART and for the divider in turn, and send every byte once" time="4.228">
+                      <failure message="org.scalatest.exceptions.TestFailedException: &quot;4294967295[9]&quot; did not equal &quot;4294967295[4294967295]&quot;" type="sbt.ForkMain$ForkError">sbt.ForkMain$ForkError: org.scalatest.exceptions.TestFailedException: &quot;4294967295[9]&quot; did not equal &quot;4294967295[4294967295]&quot;
+	at org.scalatest.Assertions.newAssertionFailedException(Assertions.scala:472)
+	at org.scalatest.Assertions.newAssertionFailedException$(Assertions.scala:471)
+	at org.scalatest.Assertions$.newAssertionFailedException(Assertions.scala:1231)
+	at org.scalatest.Assertions$AssertionsHelper.macroAssert(Assertions.scala:1295)
+	at mycpu.rv32im.StallSpec.$anonfun$new$29(StallSpec.scala:213)
+	at mycpu.rv32im.StallSpec.$anonfun$new$29$adapted(StallSpec.scala:208)
+	at chisel3.simulator.SimulatorAPI.$anonfun$simulate$1(SimulatorAPI.scala:103)
+	at chisel3.simulator.SimulatorAPI.$anonfun$simulate$1$adapted(SimulatorAPI.scala:101)
+	at chisel3.simulator.SimulatorAPI.$anonfun$simulateRaw$1(SimulatorAPI.scala:57)
+	at chisel3.simulator.SimulatorAPI.$anonfun$simulateRaw$1$adapted(SimulatorAPI.scala:56)
+	at chisel3.simulator.Simulator.$anonfun$_simulate$8(Simulator.scala:367)
+	at chisel3.simulator.package$ChiselSimulation.$anonfun$runElaboratedModule$2(package.scala:124)
+	at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+	at chisel3.simulator.package$AnySimulatedModule$.withValue(package.scala:108)
+	at chisel3.simulator.package$ChiselSimulation.$anonfun$runElaboratedModule$1(package.scala:124)
+	at svsim.Simulation.$anonfun$run$4(Simulation.scala:70)
+	at scala.util.Try$.apply(Try.scala:217)
+	at svsim.Simulation.run(Simulation.scala:69)
+	at chisel3.simulator.package$ChiselSimulation.runElaboratedModule(package.scala:121)
+	at chisel3.simulator.Simulator.$anonfun$_simulate$7(Simulator.scala:366)
+	at scala.util.Try$.apply(Try.scala:217)
+	at chisel3.simulator.Simulator.simulate(Simulator.scala:366)
+	at chisel3.simulator.Simulator.simulate$(Simulator.scala:150)
+	at chisel3.simulator.HasSimulator$simulators$$anon$1$$anon$2.simulate(HasSimulator.scala:49)
+	at chisel3.simulator.SimulatorAPI.simulateRaw(SimulatorAPI.scala:56)
+	at chisel3.simulator.SimulatorAPI.simulateRaw$(SimulatorAPI.scala:34)
+	at mycpu.rv32im.StallSpec.simulateRaw(StallSpec.scala:22)
+	at chisel3.simulator.SimulatorAPI.simulate(SimulatorAPI.scala:101)
+	at chisel3.simulator.SimulatorAPI.simulate$(SimulatorAPI.scala:81)
+	at mycpu.rv32im.StallSpec.simulate(StallSpec.scala:22)
+	at mycpu.rv32im.StallSpec.$anonfun$new$27(StallSpec.scala:208)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.scalatest.OutcomeOf.outcomeOf(OutcomeOf.scala:85)
+	at org.scalatest.OutcomeOf.outcomeOf$(OutcomeOf.scala:83)
+	at org.scalatest.OutcomeOf$.outcomeOf(OutcomeOf.scala:104)
+	at org.scalatest.Transformer.apply(Transformer.scala:22)
+	at org.scalatest.Transformer.apply(Transformer.scala:20)
+	at org.scalatest.flatspec.AnyFlatSpecLike$$anon$5.apply(AnyFlatSpecLike.scala:1832)
+	at org.scalatest.TestSuite.withFixture(TestSuite.scala:196)
+	at org.scalatest.TestSuite.withFixture$(TestSuite.scala:195)
+	at mycpu.rv32im.StallSpec.chisel3$testing$scalatest$HasConfigMap$$super$withFixture(StallSpec.scala:22)
+	at chisel3.testing.scalatest.HasConfigMap.$anonfun$withFixture$1(HasConfigMap.scala:37)
+	at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+	at chisel3.testing.scalatest.HasConfigMap.withFixture(HasConfigMap.scala:37)
+	at chisel3.testing.scalatest.HasConfigMap.withFixture$(HasConfigMap.scala:35)
+	at mycpu.rv32im.StallSpec.chisel3$testing$scalatest$TestingDirectory$$super$withFixture(StallSpec.scala:22)
+	at chisel3.testing.scalatest.TestingDirectory.$anonfun$withFixture$1(WithTestingDirectory.scala:47)
+	at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+	at chisel3.testing.scalatest.TestingDirectory.withFixture(WithTestingDirectory.scala:47)
+	at chisel3.testing.scalatest.TestingDirectory.withFixture$(WithTestingDirectory.scala:45)
+	at mycpu.rv32im.StallSpec.withFixture(StallSpec.scala:22)
+	at org.scalatest.flatspec.AnyFlatSpecLike.invokeWithFixture$1(AnyFlatSpecLike.scala:1830)
+	at org.scalatest.flatspec.AnyFlatSpecLike.$anonfun$runTest$1(AnyFlatSpecLike.scala:1842)
+	at org.scalatest.SuperEngine.runTestImpl(Engine.scala:306)
+	at org.scalatest.flatspec.AnyFlatSpecLike.runTest(AnyFlatSpecLike.scala:1842)
+	at org.scalatest.flatspec.AnyFlatSpecLike.runTest$(AnyFlatSpecLike.scala:1824)
+	at org.scalatest.flatspec.AnyFlatSpec.runTest(AnyFlatSpec.scala:1686)
+	at org.scalatest.flatspec.AnyFlatSpecLike.$anonfun$runTests$1(AnyFlatSpecLike.scala:1900)
+	at org.scalatest.SuperEngine.$anonfun$runTestsInBranch$1(Engine.scala:413)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.scalatest.SuperEngine.traverseSubNodes$1(Engine.scala:401)
+	at org.scalatest.SuperEngine.runTestsInBranch(Engine.scala:390)
+	at org.scalatest.SuperEngine.$anonfun$runTestsInBranch$1(Engine.scala:427)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.scalatest.SuperEngine.traverseSubNodes$1(Engine.scala:401)
+	at org.scalatest.SuperEngine.runTestsInBranch(Engine.scala:396)
+	at org.scalatest.SuperEngine.runTestsImpl(Engine.scala:475)
+	at org.scalatest.flatspec.AnyFlatSpecLike.runTests(AnyFlatSpecLike.scala:1900)
+	at org.scalatest.flatspec.AnyFlatSpecLike.runTests$(AnyFlatSpecLike.scala:1899)
+	at org.scalatest.flatspec.AnyFlatSpec.runTests(AnyFlatSpec.scala:1686)
+	at org.scalatest.Suite.run(Suite.scala:1114)
+	at org.scalatest.Suite.run$(Suite.scala:1096)
+	at org.scalatest.flatspec.AnyFlatSpec.org$scalatest$flatspec$AnyFlatSpecLike$$super$run(AnyFlatSpec.scala:1686)
+	at org.scalatest.flatspec.AnyFlatSpecLike.$anonfun$run$1(AnyFlatSpecLike.scala:1945)
+	at org.scalatest.SuperEngine.runImpl(Engine.scala:535)
+	at org.scalatest.flatspec.AnyFlatSpecLike.run(AnyFlatSpecLike.scala:1945)
+	at org.scalatest.flatspec.AnyFlatSpecLike.run$(AnyFlatSpecLike.scala:1943)
+	at org.scalatest.flatspec.AnyFlatSpec.run(AnyFlatSpec.scala:1686)
+	at org.scalatest.tools.Framework.org$scalatest$tools$Framework$$runSuite(Framework.scala:321)
+	at org.scalatest.tools.Framework$ScalaTestTask.execute(Framework.scala:517)
+	at sbt.ForkMain$Run.lambda$runTest$1(ForkMain.java:414)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+</failure>
+                    </testcase>
+          <system-out><![CDATA[]]></system-out>
+          <system-err><![CDATA[]]></system-err>
+        </testsuite>

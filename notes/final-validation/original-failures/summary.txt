@@ -1,0 +1,48 @@
+
+[1-single-cycle] mycpu.singlecycle.DecodeMapSpec
+DataBus should pass on a device that makes the core wait, and a device's own error
+chisel3.simulator.FailedExpectationException: Failed Expectation ------------------------------------------------------------------------------ Observed value: 'Bool(true)' Expected value: 'Bool(false)' the other devices' answers do not count @[1-single-cycle/src/test/scala/mycpu/singlecycle/DecodeMapSpec.scala:109:34] ------------------------------------------------------------------------------
+sbt.ForkMain$ForkError: chisel3.simulator.FailedExpectationException: Failed Expectation
+------------------------------------------------------------------------------
+Observed value: 'Bool(true)'
+Expected value: 'Bool(false)'
+the other devices' answers do not count @[1-single-cycle/src/test/scala/mycpu/singlecycle/DecodeMapSpec.scala:109:34]
+------------------------------------------------------------------------------
+
+[1-single-cycle] mycpu.singlecycle.T1UartSpec
+The T1 system should hold a store to TXDATA while the FIFO is full, and send every byte once
+org.scalatest.exceptions.TestFailedException: 0 was not greater than 245 only 0 cycles without a record
+sbt.ForkMain$ForkError: org.scalatest.exceptions.TestFailedException: 0 was not greater than 245 only 0 cycles without a record
+	at org.scalatest.Assertions.newAssertionFailedException(Assertions.scala:472)
+	at org.scalatest.Assertions.newAssertionFailedException$(Assertions.scala:471)
+	at org.scalatest.Assertions$.newAssertionFailedException(Assertions.scala:1231)
+	at org.scalatest.Assertions$AssertionsHelper.macroAssert(Assertions.scala:1295)
+	at mycpu.singlecycle.T1UartSpec.$anonfun$new$3(T1UartSpec.scala:56)
+	at mycpu.singlecycle.T1UartSpec.$anonfun$new$3$adapted(T1UartSpec.scala:43)
+	at chisel3.simulator.SimulatorAPI.$anonfun$simulate$1(SimulatorAPI.scala:103)
+	at chisel3.simulator.SimulatorAPI.$anonfun$simulate$1$adapted(SimulatorAPI.scala:101)
+	at chisel3.simulator.SimulatorAPI.$anonfun$simulateRaw$1(SimulatorAPI.scala:57)
+	at chisel3.simulator.SimulatorAPI.$anonfun$simulateRaw$1$adapted(SimulatorAPI.scala:56)
+	at chisel3.simulator.Simulator.$anonfun$_simulate$8(Simulator.scala:367)
+	at chisel3.simulator.package$ChiselSimulation.$anonfun$runElaboratedModule$2(package.scala:124)
+	at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+	at chisel3.simulator.package$AnySimulatedModule$.withValue(package.scala:108)
+
+[2-rv32im] mycpu.rv32im.StallSpec
+The T2 system should wait for the UART and for the divider in turn, and send every byte once
+org.scalatest.exceptions.TestFailedException: "4294967295[9]" did not equal "4294967295[4294967295]"
+sbt.ForkMain$ForkError: org.scalatest.exceptions.TestFailedException: "4294967295[9]" did not equal "4294967295[4294967295]"
+	at org.scalatest.Assertions.newAssertionFailedException(Assertions.scala:472)
+	at org.scalatest.Assertions.newAssertionFailedException$(Assertions.scala:471)
+	at org.scalatest.Assertions$.newAssertionFailedException(Assertions.scala:1231)
+	at org.scalatest.Assertions$AssertionsHelper.macroAssert(Assertions.scala:1295)
+	at mycpu.rv32im.StallSpec.$anonfun$new$29(StallSpec.scala:213)
+	at mycpu.rv32im.StallSpec.$anonfun$new$29$adapted(StallSpec.scala:208)
+	at chisel3.simulator.SimulatorAPI.$anonfun$simulate$1(SimulatorAPI.scala:103)
+	at chisel3.simulator.SimulatorAPI.$anonfun$simulate$1$adapted(SimulatorAPI.scala:101)
+	at chisel3.simulator.SimulatorAPI.$anonfun$simulateRaw$1(SimulatorAPI.scala:57)
+	at chisel3.simulator.SimulatorAPI.$anonfun$simulateRaw$1$adapted(SimulatorAPI.scala:56)
+	at chisel3.simulator.Simulator.$anonfun$_simulate$8(Simulator.scala:367)
+	at chisel3.simulator.package$ChiselSimulation.$anonfun$runElaboratedModule$2(package.scala:124)
+	at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+	at chisel3.simulator.package$AnySimulatedModule$.withValue(package.scala:108)
