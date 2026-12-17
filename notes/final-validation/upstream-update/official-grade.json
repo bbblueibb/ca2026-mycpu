@@ -1,0 +1,43 @@
+{
+  "student": "P76151327",
+  "scored": true,
+  "score": 53,
+  "possible": 53,
+  "checks": [
+    {
+      "name": "history",
+      "ok": true,
+      "points": 5,
+      "seconds": 19.7,
+      "detail": "hash chain and commit rules hold"
+    },
+    {
+      "name": "task1",
+      "ok": true,
+      "points": 12,
+      "seconds": 495.8,
+      "detail": "[info]   + seeds 0 to 499 \n[info] Run completed in 6 minutes, 30 seconds.\n[info] Total number of tests run: 60\n[info] Suites: completed 14, aborted 0\n[info] Tests: succeeded 60, failed 0, canceled 0, ignored 0, pending 0\n[info] All tests passed.\n[success] Total time: 413 s (0:06:53.0), completed Dec 18, 2026, 3:00:09 AM\nmake: Leaving directory '/tmp/grade.H3yCbw/1-single-cycle'"
+    },
+    {
+      "name": "task2",
+      "ok": true,
+      "points": 12,
+      "seconds": 570.4,
+      "detail": "[info]   + seeds 0 to 499: 140737 instructions, 207769 cycles for the divider \n[info] Run completed in 9 minutes, 2 seconds.\n[info] Total number of tests run: 70\n[info] Suites: completed 14, aborted 0\n[info] Tests: succeeded 70, failed 0, canceled 0, ignored 0, pending 0\n[info] All tests passed.\n[success] Total time: 560 s (0:09:20.0), completed Dec 18, 2026, 3:09:40 AM\nmake: Leaving directory '/tmp/grade.H3yCbw/2-rv32im'"
+    },
+    {
+      "name": "task4",
+      "ok": true,
+      "points": 12,
+      "seconds": 1208.8,
+      "detail": "[info]   + seeds 0 to 499: 160307 records in 448620 cycles, 10908 CSR writes, 8199 divisions \n[info] Run completed in 19 minutes, 33 seconds.\n[info] Total number of tests run: 44\n[info] Suites: completed 10, aborted 0\n[info] Tests: succeeded 44, failed 0, canceled 0, ignored 0, pending 0\n[info] All tests passed.\n[success] Total time: 1193 s (0:19:53.0), completed Dec 18, 2026, 3:29:49 AM\nmake: Leaving directory '/tmp/grade.H3yCbw/4-pipeline'"
+    },
+    {
+      "name": "task5",
+      "ok": true,
+      "points": 12,
+      "seconds": 860.5,
+      "detail": "[info] - should not, with the no-decerr mutant of the crossbar, which the comparison catches\n[info] Run completed in 13 minutes, 58 seconds.\n[info] Total number of tests run: 116\n[info] Suites: completed 14, aborted 0\n[info] Tests: succeeded 116, failed 0, canceled 0, ignored 0, pending 0\n[info] All tests passed.\n[success] Total time: 856 s (0:14:16.0), completed Dec 18, 2026, 3:44:09 AM\nmake: Leaving directory '/tmp/grade.H3yCbw/5-soc'"
+    }
+  ]
+}

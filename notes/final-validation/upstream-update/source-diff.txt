@@ -1,0 +1,5 @@
+.github/workflows/ci.yml |  1 +
+ scripts/commit-msg.hook  |  2 ++
+ scripts/grade.sh         | 28 ++++++++++++++++++++--------
+ scripts/test_hooks.py    | 29 +++++++++++++++++++++++++++++
+ 4 files changed, 52 insertions(+), 8 deletions(-)

@@ -1,0 +1,4 @@
+Validated submission: 9120ffed02c5f6c6ce285f04563f1e820f749427
+Submission tree: 674ce4ffbc30b545431a3a554f85e31cc483bab1
+Official harness: 2fa9cfd9968dbf0dc6e327660d382062180373a6
+Defense version: 678c36af1bb7b7f7e493ba5f7cfd9815d4bf6a78

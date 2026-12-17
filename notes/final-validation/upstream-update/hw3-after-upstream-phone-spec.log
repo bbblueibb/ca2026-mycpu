@@ -1,0 +1,25 @@
+[info] welcome to sbt 1.13.1 (Ubuntu Java 17.0.21.1)
+[info] loading settings for project ca2026-mycpu-build from plugins.sbt...
+[info] loading project definition from /home/shawn/ca2026-mycpu/project
+[info] loading settings for project root from build.sbt...
+[info] set current project to ca2026-mycpu (in build file:/home/shawn/ca2026-mycpu/)
+[info] compiling 1 Scala source to /home/shawn/ca2026-mycpu/5-soc/target/scala-2.13/classes ...
+[info] done compiling
+[info] PhoneSpec:
+[info] Phone
+[info] - should have the registers that phone.h gives to programs
+[info] - should have the register map that software/runtime/include/phone.h gives to programs
+[info] - should read and write the framebuffer by bytes, halfwords and words
+[info] - should fill rectangles as a model of them does, clipped to the display, at odd and even edges
+[info] - should queue fills, report busy, free slots, fill events and overflow, and draw them in order
+[info] - should never lose a CPU store while a fill runs
+[info] - should scan out the picture, the border around it and black outside the active area
+[info] - should count frames and raise the vblank event where the VGA's scan enters line 480
+[info] - should keep a new vblank event that arrives in the cycle in which software clears the old one
+[info] - should queue input events in order, with a status, a flush, an overflow and an interrupt
+[info] Run completed in 39 seconds, 327 milliseconds.
+[info] Total number of tests run: 10
+[info] Suites: completed 1, aborted 0
+[info] Tests: succeeded 10, failed 0, canceled 0, ignored 0, pending 0
+[info] All tests passed.
+[success] Total time: 46 s, completed Dec 15, 2026, 2:10:50 PM
